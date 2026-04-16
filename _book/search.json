@@ -1,0 +1,32 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "These1",
+    "section": "",
+    "text": "Plan (300 pages, fin août 2027)\n\nIntroduction (20 pages) Juin-Juillet 2027\nÉtat de la question (30 pages) Mai 2027\n\nTemples et sanctuaires de Britannia\nTournant spatial\nWeb sémantique/LOD\n\nProblématique (5 pages) Juillet-Septembre 2026\nSources (10 pages) Juillet-Septembre 2026\nMéthodologie (5 pages) Juillet-Septembre 2026\n\nWikidata comme gazetteer\n\nAnalyse typologique des temples (60 pages) Octobre-Novembre 2026\nAnalyse spatiale d’une région (50 pages) Décembre-Janvier 2027 7.1 étude comparée avec Gaule?\nAnalyse spatiale d’un temple (40 pages) Février-Mars 2027\nComment Wikidata change mon analyse de mon gazetteer, comparaison par rapport à d’autres gazetteer aussi, pros/cons, solutions(?), how to go further. Analyse donc critique de mon approche numérique Avril 2027\nConclusion (20 pages) Juin-Juillet 2027\nAppendix (gazetteer simplifié)\n\nSéparer le travail méthodologique avec le travail d’analyse, comme ça, c’est moins intense selon Gabby. C’est mieux\nMettre aussi combien de pages j’ai fait sur mon objectif pour m’encourager\n\n\n\n\n\ngantt\n    title Calendrier thèse Maxime Guénette\n    dateFormat MM-YYYY\n    section Section\n        A task          :a1, 2014-01-01, 30d\n        Another task    :after a1, 20d\n    section Another\n        Task in Another :2014-01-12, 12d\n        another task    :24d",
+    "crumbs": [
+      "Plan (300 pages, fin août 2027)"
+    ]
+  },
+  {
+    "objectID": "intro.html",
+    "href": "intro.html",
+    "title": "1  Introduction",
+    "section": "",
+    "text": "This is a book created from markdown and executable code.\nSee (knuth84?) for additional discussion of literate programming.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "summary.html",
+    "href": "summary.html",
+    "title": "2  Summary",
+    "section": "",
+    "text": "In summary, this book has no content whatsoever.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Summary</span>"
+    ]
+  }
+]

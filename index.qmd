@@ -1,0 +1,45 @@
+# Plan (300 pages, fin août 2027) {.unnumbered}
+
+1. Introduction (20 pages) Juin-Juillet 2027
+
+2. État de la question (30 pages) Mai 2027	
+   1. Temples et sanctuaires de Britannia
+   2. Tournant spatial
+   3. Web sémantique/LOD
+
+3. Problématique (5 pages) Juillet-Septembre 2026
+
+4. Sources (10 pages) Juillet-Septembre 2026
+
+5. Méthodologie (5 pages) Juillet-Septembre 2026
+    1. Wikidata comme gazetteer
+
+6. Analyse typologique des temples (60 pages) Octobre-Novembre 2026
+
+7. Analyse spatiale d’une région (50 pages)	Décembre-Janvier 2027
+7.1 étude comparée avec Gaule?
+
+1. Analyse spatiale d’un temple (40 pages) Février-Mars 2027
+
+2. Comment Wikidata change mon analyse de mon gazetteer, comparaison par rapport à d’autres gazetteer aussi, pros/cons, solutions(?), how to go further. Analyse donc critique de mon approche numérique				         Avril 2027
+
+3.    Conclusion (20 pages) Juin-Juillet 2027
+
+4.    Appendix (gazetteer simplifié)
+
+Séparer le travail méthodologique avec le travail d’analyse, comme ça, c’est moins intense selon Gabby. C’est mieux 
+
+Mettre aussi combien de pages j’ai fait sur mon objectif pour m’encourager 
+
+```{mermaid}
+gantt
+    title Calendrier thèse Maxime Guénette
+    dateFormat MM-YYYY
+    section Section
+        A task          :a1, 2014-01-01, 30d
+        Another task    :after a1, 20d
+    section Another
+        Task in Another :2014-01-12, 12d
+        another task    :24d
+```
+
