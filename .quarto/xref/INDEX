@@ -10,5 +10,17 @@
   },
   "references.qmd": {
     "references.html": "ffcc4e34"
+  },
+  "resume.qmd": {
+    "resume.html": "a0ed7da9"
+  },
+  "remerciement.qmd": {
+    "remerciement.html": "c14bbcc7"
+  },
+  "table_figure.qmd": {
+    "table_figure.html": "b5b242db"
+  },
+  "table_matiere.qmd": {
+    "table_matiere.html": "7d89b513"
   }
 }

@@ -1,17 +1,26 @@
 project:
   type: book
 
+lang: fr
+
 book:
-  title: "These1"
-  author: "Norah Jones"
+  title: "Thèse"
+  author: "Maxime Guénette"
   date: "4/16/2026"
   chapters:
     - index.qmd
+    - resume.qmd
+    - remerciement.qmd
+    - table_matiere.qmd
+    - table_figure.qmd
     - intro.qmd
-    - summary.qmd
     - references.qmd
 
+  page-footer: 
+    right: Ce livre numérique a été écrit avec <a href="https://quarto.org/">Quarto</a>.
+
 bibliography: references.bib
+csl: chicago-fullnote-bibliography-fr.csl
 
 format:
   html:
@@ -21,5 +30,5 @@ format:
   pdf:
     documentclass: scrreprt
 
-
-
+comments:
+  hypothesis: true
