@@ -4,7 +4,7 @@
 
 1. Introduction (20 pages) Juin-Juillet 2027
 
-2. État de la question (30 pages) Mai 2027	
+2. État de la question (30 pages) 2027	
    1. Temples et sanctuaires de Britannia
    2. Tournant spatial
    3. Web sémantique/LOD
@@ -33,35 +33,308 @@ Séparer le travail méthodologique du travail d’analyse, comme ça, c’est m
 
 Mettre aussi combien de pages j’ai fait sur mon objectif pour m’encourager 
 
-```{mermaid}
-gantt
-    dateFormat  DD-MM-YYYY
-    title       Calendrier de thèse
-    excludes    weekends
-    %% (`excludes` accepts specific dates in YYYY-MM-DD format, days of the week ("sunday") or "weekends", but not the word "weekdays".)
 
-    section A section
-    Completed task            :done,    des1, 2014-01-06,2014-01-08
-    Active task               :active,  des2, 2014-01-09, 3d
-    Future task               :         des3, after des2, 5d
-    Future task2              :         des4, after des3, 5d
+::: {.content-visible when-format="html"}
+```{=html}
+<style>
+  .gantt-wrap {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #1a1a1a;
+    padding: 1.5rem 0;
+    width: calc(100% + 180px);
+  }
+  .gantt-header {
+    display: flex; align-items: baseline; justify-content: space-between;
+    margin-bottom: 1.25rem; flex-wrap: wrap; gap: 8px;
+  }
+  .gantt-title { font-size: 20px; font-weight: 600; color: #1a1a1a; }
+  .gantt-subtitle { font-size: 13px; color: #6b7280; margin-top: 3px; }
+  .legend {
+    display: flex; gap: 16px; align-items: center;
+    flex-wrap: wrap; margin-bottom: 1.25rem;
+    font-size: 12px; color: #6b7280;
+  }
+  .legend-dot {
+    width: 10px; height: 10px; border-radius: 2px;
+    display: inline-block; margin-right: 4px;
+  }
+  .gantt-container { width: 100%; overflow-x: visible; }
+  .gantt-table { width: 100%; border-collapse: collapse; }
+  .gantt-table thead th {
+    font-size: 12px; font-weight: 500; color: #6b7280;
+    padding: 4px 6px; text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .gantt-table thead th.label-col {
+    text-align: left; width: 150px; min-width: 150px; padding-left: 0;
+  }
+  .gantt-table thead th.pages-col { width: 80px; min-width: 80px; }
+  .gantt-table thead th.deadline-col { width: 90px; min-width: 90px; text-align: left; }
+  .gantt-row { border-bottom: 1px solid #f3f4f6; }
+  .gantt-row:hover { background: #fafafa; }
+  .label-cell {
+    padding: 8px 8px 8px 0; font-size: 13px;
+    width: 150px; min-width: 150px;
+    vertical-align: middle; line-height: 1.4;
+  }
+  .chap-num { font-weight: 600; font-size: 11px; color: #9ca3af; }
+  .chap-name { font-weight: 400; color: #374151; }
+  .bar-cell { padding: 6px 4px; vertical-align: middle; position: relative; }
+  .bar-bg {
+    height: 28px; border-radius: 4px; position: relative;
+    overflow: hidden; background: #EEEDFE;
+  }
+  .bar-fill {
+    height: 100%; border-radius: 4px; position: absolute;
+    left: 0; top: 0; background: #1D9E75;
+    transition: width 0.4s ease;
+  }
+  .bar-outline {
+    position: absolute; left: 0; top: 0; height: 100%; width: 100%;
+    border-radius: 4px; border: 2px solid #7F77DD; pointer-events: none;
+  }
+  .bar-pct {
+    position: absolute; right: 8px; top: 50%;
+    transform: translateY(-50%);
+    font-size: 11px; font-weight: 600; color: #4A3F8F;
+    pointer-events: none; white-space: nowrap;
+  }
+  .pages-cell {
+    padding: 6px 4px; vertical-align: middle;
+    width: 80px; min-width: 80px;
+  }
+  .pages-input-wrap { display: flex; align-items: center; gap: 5px; font-size: 12px; }
+  .phd-input {
+    width: 34px; font-size: 12px; padding: 4px 4px;
+    text-align: center;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px !important;
+    background: #ffffff !important;
+    color: #1a1a1a !important;
+    outline: none !important;
+    box-shadow: none !important;
+    -webkit-appearance: none;
+    appearance: none;
+    pointer-events: auto !important;
+    position: relative;
+    z-index: 10;
+  }
+  .phd-input:focus {
+    border-color: #7F77DD !important;
+    outline: none !important;
+  }
+  .pages-input-wrap .slash { color: #d1d5db; }
+  .pages-input-wrap .total { color: #6b7280; font-weight: 500; }
+  .deadline-cell {
+    padding: 6px 6px 6px 6px; vertical-align: middle;
+    font-size: 11px; white-space: nowrap;
+    width: 90px; min-width: 90px;
+  }
+  .deadline-pill {
+    display: inline-block; padding: 2px 8px; border-radius: 20px;
+    font-size: 11px; font-weight: 500;
+    background: #EEEDFE; color: #4A3F8F;
+  }
+  .deadline-pill.past { background: #E1F5EE; color: #0F6E56; }
+  .deadline-pill.soon { background: #FAECE7; color: #993C1D; }
+  .summary-bar {
+    margin-top: 1.5rem; padding: 1rem 1.25rem;
+    background: #f9fafb; border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    display: flex; gap: 24px; flex-wrap: wrap; align-items: center;
+  }
+  .summary-stat { text-align: center; }
+  .summary-stat .val { font-size: 22px; font-weight: 600; }
+  .summary-stat .lbl { font-size: 12px; color: #6b7280; margin-top: 2px; }
+  .global-bar-wrap { flex: 1; min-width: 160px; }
+  .global-bar-wrap .glbl-label { font-size: 12px; color: #6b7280; margin-bottom: 6px; }
+  .global-bar { height: 10px; border-radius: 5px; background: #EEEDFE; overflow: hidden; }
+  .global-bar-fill { height: 100%; border-radius: 5px; background: #1D9E75; transition: width 0.4s; }
+  .month-header-row { display: flex; width: 100%; }
+  .month-lbl {
+    flex: 0 0 auto; text-align: center;
+    font-size: 11px; color: #6b7280; padding: 0 1px;
+    overflow: hidden; white-space: nowrap;
+  }
+  .save-notice { font-size: 11px; color: #9ca3af; margin-top: 0.75rem; text-align: right; }
+</style>
 
-    section Critical tasks
-    Completed task in the critical line :crit, done, 2014-01-06,24h
-    Implement parser and jison          :crit, done, after des1, 2d
-    Create tests for parser             :crit, active, 3d
-    Future task in critical line        :crit, 5d
-    Create tests for renderer           :2d
-    Add to mermaid                      :until isadded
-    Functionality added                 :milestone, isadded, 2014-01-25, 0d
+<div class="gantt-wrap" id="ganttWrap">
+  <div class="gantt-header">
+    <div>
+      <div class="gantt-title">Progression de la thèse</div>
+      <div class="gantt-subtitle">Fin prévue : août 2027 &nbsp;·&nbsp; 300 pages au total</div>
+    </div>
+  </div>
 
-    section Documentation
-    Describe gantt syntax               :active, a1, after des1, 3d
-    Add gantt diagram to demo page      :after a1  , 20h
-    Add another diagram to demo page    :doc1, after a1  , 48h
+  <div class="legend">
+    <span><span class="legend-dot" style="background:#1D9E75"></span>Pages rédigées</span>
+    <span><span class="legend-dot" style="background:#EEEDFE;border:2px solid #7F77DD"></span>Période cible</span>
+    <span><span class="legend-dot" style="background:#D85A30"></span>Aujourd'hui</span>
+  </div>
 
-    section Last section
-    Describe gantt syntax               :after doc1, 3d
-    Add gantt diagram to demo page      :20h
-    Add another diagram to demo page    :48h
+  <div class="gantt-container">
+    <table class="gantt-table" id="ganttTable">
+      <thead>
+        <tr>
+          <th class="label-col">Chapitre</th>
+          <th id="timelineHeader" style="text-align:left;padding:4px 4px;"></th>
+          <th class="pages-col">Pages</th>
+          <th class="deadline-col">Échéance</th>
+        </tr>
+      </thead>
+      <tbody id="ganttBody"></tbody>
+    </table>
+  </div>
+
+  <div class="summary-bar" id="summaryBar"></div>
+  <div class="save-notice">Progression sauvegardée automatiquement dans votre navigateur</div>
+</div>
+
+<script>
+(function() {
+  var chapters = [
+    { num: "1",  name: "Introduction",                  pages: 20, start: "2027-06-01", end: "2027-07-31" },
+    { num: "2",  name: "État de la question",           pages: 30, start: "2027-05-01", end: "2027-05-31" },
+    { num: "3",  name: "Problématique",                 pages: 5,  start: "2026-07-01", end: "2026-09-30" },
+    { num: "4",  name: "Sources",                       pages: 10, start: "2026-07-01", end: "2026-09-30" },
+    { num: "5",  name: "Méthodologie",                  pages: 5,  start: "2026-07-01", end: "2026-09-30" },
+    { num: "6",  name: "Analyse typologique",           pages: 60, start: "2026-10-01", end: "2026-11-30" },
+    { num: "7",  name: "Analyse spatiale — région",     pages: 50, start: "2026-12-01", end: "2027-01-31" },
+    { num: "8",  name: "Analyse spatiale — temple",     pages: 40, start: "2027-02-01", end: "2027-03-31" },
+    { num: "9",  name: "Critique numérique (Wikidata)", pages: 40, start: "2027-04-01", end: "2027-04-30" },
+    { num: "10", name: "Conclusion",                    pages: 20, start: "2027-06-01", end: "2027-07-31" },
+  ];
+
+  var STATE_KEY = "gantt_phd_pages_v4";
+  var today  = new Date("2026-06-08");
+  var tStart = new Date("2026-07-01");
+  var tEnd   = new Date("2027-07-31");
+  var totalMs = tEnd - tStart;
+
+  var pagesDone = {};
+  try { var s = localStorage.getItem(STATE_KEY); if (s) pagesDone = JSON.parse(s); } catch(e) {}
+
+  function save() { try { localStorage.setItem(STATE_KEY, JSON.stringify(pagesDone)); } catch(e) {} }
+
+  function pct(dateStr) {
+    return Math.max(0, Math.min(100, ((new Date(dateStr) - tStart) / totalMs) * 100));
+  }
+
+  function fmtMonth(d) {
+    var s = d.toLocaleDateString("fr-FR", { month: "long" });
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+
+  function fmtDeadline(dateStr) {
+    return new Date(dateStr).toLocaleDateString("fr-FR", { month: "short", year: "numeric" });
+  }
+
+  function pillClass(endStr) {
+    var diff = (new Date(endStr) - today) / 86400000;
+    if (diff < 0)  return "past";
+    if (diff < 30) return "soon";
+    return "";
+  }
+
+  function buildTimeline() {
+    var th = document.getElementById("timelineHeader");
+    var months = [];
+    var cur = new Date(tStart); cur.setDate(1);
+    while (cur <= tEnd) { months.push(new Date(cur)); cur.setMonth(cur.getMonth() + 1); }
+    var w = (100 / months.length).toFixed(3);
+    var html = '<div class="month-header-row">';
+    months.forEach(function(m) {
+      html += '<span class="month-lbl" style="width:' + w + '%">' + fmtMonth(m) + '</span>';
+    });
+    th.innerHTML = html + "</div>";
+  }
+
+  function buildRows() {
+    var tbody = document.getElementById("ganttBody");
+    var todayPct = pct(today.toISOString().slice(0,10));
+    tbody.innerHTML = "";
+    chapters.forEach(function(ch, i) {
+      var left  = pct(ch.start);
+      var width = Math.max(2, pct(ch.end) - left);
+      var done  = pagesDone[i] || 0;
+      var fp    = Math.min(100, (done / ch.pages) * 100);
+      var pc    = pillClass(ch.end);
+      var tr = document.createElement("tr");
+      tr.className = "gantt-row";
+      tr.innerHTML =
+        '<td class="label-cell">' +
+          '<span class="chap-num">Ch.\u00a0' + ch.num + '</span><br>' +
+          '<span class="chap-name">' + ch.name + '</span>' +
+        '</td>' +
+        '<td class="bar-cell" style="position:relative;">' +
+          '<div style="position:absolute;left:' + todayPct.toFixed(2) + '%;top:0;bottom:0;width:2px;background:#D85A30;z-index:3;pointer-events:none;"></div>' +
+          '<div style="margin-left:' + left.toFixed(2) + '%;width:' + width.toFixed(2) + '%;">' +
+            '<div class="bar-bg">' +
+              '<div class="bar-fill" id="fill_' + i + '" style="width:' + fp.toFixed(1) + '%;"></div>' +
+              '<div class="bar-outline"></div>' +
+              '<span class="bar-pct" id="pct_' + i + '">' + (done > 0 ? Math.round(fp) + "%" : "") + '</span>' +
+            '</div>' +
+          '</div>' +
+        '</td>' +
+        '<td class="pages-cell">' +
+          '<div class="pages-input-wrap">' +
+            '<input class="phd-input" type="text" inputmode="numeric" pattern="[0-9]*" ' +
+              'value="' + (done > 0 ? done : "") + '" placeholder="0" id="inp_' + i + '" ' +
+              'autocomplete="off" aria-label="Pages rédigées pour ' + ch.name + '">' +
+            '<span class="slash">/</span>' +
+            '<span class="total">' + ch.pages + '</span>' +
+          '</div>' +
+        '</td>' +
+        '<td class="deadline-cell">' +
+          '<span class="deadline-pill ' + pc + '">' + fmtDeadline(ch.end) + '</span>' +
+        '</td>';
+      tbody.appendChild(tr);
+    });
+  }
+
+  function buildSummary() {
+    var totalPg   = chapters.reduce(function(s,c){ return s+c.pages; }, 0);
+    var writtenPg = chapters.reduce(function(s,c,i){ return s+(pagesDone[i]||0); }, 0);
+    var pctDone   = totalPg > 0 ? Math.round((writtenPg/totalPg)*100) : 0;
+    var chapsDone = chapters.filter(function(c,i){ return (pagesDone[i]||0)>=c.pages; }).length;
+    document.getElementById("summaryBar").innerHTML =
+      '<div class="summary-stat"><div class="val" style="color:#1D9E75">' + writtenPg + '</div><div class="lbl">pages rédigées</div></div>' +
+      '<div class="summary-stat"><div class="val">' + totalPg + '</div><div class="lbl">pages totales</div></div>' +
+      '<div class="summary-stat"><div class="val">' + chapsDone + '/' + chapters.length + '</div><div class="lbl">chapitres complétés</div></div>' +
+      '<div class="global-bar-wrap">' +
+        '<div class="glbl-label">Progression globale &mdash; <strong>' + pctDone + '%</strong></div>' +
+        '<div class="global-bar"><div class="global-bar-fill" style="width:' + pctDone + '%;"></div></div>' +
+      '</div>';
+  }
+
+  function ganttUpdate(i, val) {
+    var n = Math.max(0, Math.min(chapters[i].pages, parseInt(val) || 0));
+    pagesDone[i] = n;
+    save();
+    var fp = Math.min(100, (n / chapters[i].pages) * 100);
+    var fillEl = document.getElementById("fill_" + i);
+    var pctEl  = document.getElementById("pct_"  + i);
+    if (fillEl) fillEl.style.width = fp.toFixed(1) + "%";
+    if (pctEl)  pctEl.textContent  = n > 0 ? Math.round(fp) + "%" : "";
+    buildSummary();
+  }
+
+  function attachListeners() {
+    chapters.forEach(function(ch, i) {
+      var inp = document.getElementById("inp_" + i);
+      if (!inp) return;
+      inp.addEventListener("input",  function() { ganttUpdate(i, this.value); });
+      inp.addEventListener("change", function() { ganttUpdate(i, this.value); });
+    });
+  }
+
+  buildTimeline();
+  buildRows();
+  buildSummary();
+  attachListeners();
+
+})();
+</script>
 ```
+:::

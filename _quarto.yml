@@ -11,8 +11,6 @@ book:
     - index.qmd
     - resume.qmd
     - remerciement.qmd
-    - table_matiere.qmd
-    - table_figure.qmd
     - intro.qmd
     - references.qmd
 
@@ -28,7 +26,33 @@ format:
       - cosmo
       - brand
   pdf:
-    documentclass: scrreprt
+    documentclass: dms
+    classoption:
+      - 12pt
+      - twoside
+      - openany
+      - phd
+    pdf-engine: pdflatex
+    header-includes:
+      - \usepackage[T1]{fontenc}
+      - \usepackage{lmodern}
+      - \usepackage{etoolbox}
+      - \usepackage[margin=2.5cm]{geometry}
+      - \DeclareSymbolFont{largesymbols}{OMX}{cmex}{m}{n}
+      - \francais
+      - \renewcommand{\baselinestretch}{1.5}
+      - \makeatletter\patchcmd{\@footnotetext}{\footnotesize}{\renewcommand{\baselinestretch}{1}\footnotesize}{}{}\makeatother
+      - \makeatletter\AtBeginDocument{\pretocmd{\@footnotemark}{\Hy@raisedlink{\hyper@anchorstart{fnref:\theHfootnote}\hyper@anchorend}}{}{}\patchcmd{\@makefntext}{\@makefnmark}{\hyperlink{fnref:\theHfootnote}{\@makefnmark}}{}{}}\makeatother
+      - \version{1}
+      - \copyrightyear{2026}
+      - \department{Département d'histoire}
+      - \sujet{histoire}
+      - \directeur{Christian Raschle}
+      - \codirecteur{Gabriel Bodard}
+      - \president{Nom du président du jury}
+      - \membrejury{Nom du membre du jury}
+      - \examinateur{Nom de l'examinateur externe}
+      - \makeatletter\let\quarto@maketitle\maketitle\renewcommand{\maketitle}{\quarto@maketitle\maketitle}\makeatother
 
 comments:
   hypothesis: true
