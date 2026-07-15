@@ -12,6 +12,8 @@ book:
     - resume.qmd
     - remerciement.qmd
     - intro.qmd
+    - fer.qmd
+    - dh.qmd
     - references.qmd
 
   page-footer: 
@@ -19,6 +21,7 @@ book:
 
 bibliography: references.bib
 csl: chicago-fullnote-bibliography-fr.csl
+link-citations: false
 
 format:
   html:
@@ -26,6 +29,12 @@ format:
       - cosmo
       - brand
   pdf:
+    include-in-header: 
+      text: |
+        \usepackage{epigraph}
+        \setlength{\epigraphrule}{0em}
+        \setlength{\beforeepigraphskip}{-2em}
+        \setlength{\afterepigraphskip}{1em}
     documentclass: dms
     classoption:
       - 12pt
@@ -38,6 +47,7 @@ format:
       - \usepackage{lmodern}
       - \usepackage{etoolbox}
       - \usepackage[margin=2.5cm]{geometry}
+      - \DeclareUnicodeCharacter{1D52}{\textsuperscript{o}}
       - \DeclareSymbolFont{largesymbols}{OMX}{cmex}{m}{n}
       - \francais
       - \renewcommand{\baselinestretch}{1.5}

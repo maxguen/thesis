@@ -1,0 +1,138 @@
+# SPARQL queries
+
+## Âge du fer
+
+### Sites archéologiques
+
+
+
+### Sites religieux
+
+#### Carte sanctuaires groupés par leur type de lieu environnant
+
+````
+#defaultView:Map
+SELECT DISTINCT ?item ?itemLabel ?geo ?lieuLabel ?layerLabel WHERE {
+  ?item wdt:P31 wd:Q105889895;
+        wdt:P5008 wd:Q133504605;
+        wdt:P2348 wd:Q277399.
+  OPTIONAL { ?item wdt:P625 ?geo. }
+  OPTIONAL { ?item wdt:P7153 ?lieu. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
+  BIND(
+    IF(BOUND(?lieu) && STRSTARTS(STR(?lieu), "http://www.wikidata.org/.well-known/genid/"),
+       "Lieu inconnu",
+       COALESCE(?lieuLabel, ?lieu, "Lieu inconnu"))
+    AS ?layer
+  )
+}
+ORDER BY (?layer)
+````
+
+#### Sanctuaires par leur date de fondation
+
+````
+SELECT ?item ?itemLabel ?geo ?foundation ?earliestDate ?latestDate WHERE {
+  ?item wdt:P31 wd:Q105889895;
+        wdt:P5008 wd:Q133504605;
+        wdt:P2348 wd:Q277399.
+
+  {
+    ?item p:P571 ?statement.
+    ?statement pq:P1319 ?earliestDate;
+      pq:P1326 ?latestDate.
+  }
+  UNION
+  {
+    ?item wdt:P571 ?foundation.
+    FILTER NOT EXISTS {
+      ?item p:P571 ?statement2.
+      ?statement2 pq:P1319 ?earliestEx.
+    }
+  }
+  OPTIONAL { ?item wdt:P625 ?geo. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
+}
+````
+
+#### Sanctuaires par leur date de destruction
+
+````
+SELECT ?item ?itemLabel ?geo ?destruction ?earliestDate ?latestDate WHERE {
+  ?item wdt:P31 wd:Q105889895;
+        wdt:P5008 wd:Q133504605;
+        wdt:P2348 wd:Q277399.
+
+  {
+    ?item p:P576 ?statement.
+    ?statement pq:P1319 ?earliestDate;
+      pq:P1326 ?latestDate.
+  }
+  UNION
+  {
+    ?item wdt:P576 ?destruction.
+    FILTER NOT EXISTS {
+      ?item p:P576 ?statement2.
+      ?statement2 pq:P1319 ?earliestEx.
+    }
+  }
+  OPTIONAL { ?item wdt:P625 ?geo. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
+}
+````
+
+#### Requête fusionnée, sanctuaires par leur date de fondation et destruction
+
+````
+SELECT DISTINCT ?item ?itemLabel ?geo
+                ?foundation ?earliestFoundation ?latestFoundation
+                ?destruction ?earliestDestruction ?latestDestruction WHERE {
+  ?item wdt:P31 wd:Q105889895;
+        wdt:P5008 wd:Q133504605;
+        wdt:P2348 wd:Q277399.
+
+  # --- Fondation (P571) ---
+  OPTIONAL {
+    {
+      ?item p:P571 ?statementF.
+      ?statementF wikibase:rank ?rankF.
+      FILTER(?rankF != wikibase:DeprecatedRank)
+      ?statementF pq:P1319 ?earliestFoundation;
+        pq:P1326 ?latestFoundation.
+    }
+    UNION
+    {
+      ?item wdt:P571 ?foundation.
+      FILTER NOT EXISTS {
+        ?item p:P571 ?statementF2.
+        ?statementF2 pq:P1319 ?earliestFEx.
+      }
+    }
+  }
+
+  # --- Destruction (P576) ---
+  OPTIONAL {
+    {
+      ?item p:P576 ?statementD.
+      ?statementD wikibase:rank ?rankD.
+      FILTER(?rankD != wikibase:DeprecatedRank)
+      ?statementD pq:P1319 ?earliestDestruction;
+        pq:P1326 ?latestDestruction.
+    }
+    UNION
+    {
+      ?item wdt:P576 ?destruction.
+      FILTER NOT EXISTS {
+        ?item p:P576 ?statementD2.
+        ?statementD2 pq:P1319 ?earliestDEx.
+      }
+    }
+  }
+
+  OPTIONAL { ?item wdt:P625 ?geo. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
+}
+````
+
+#### Sanctuaires
+
