@@ -1,0 +1,533 @@
+# Plan doctorat (365 pages, 31 décembre 2027) {.unnumbered}
+
+1. Introduction (15 pages) (**Novembre 2027**)
+2. État de la question, méthodologie, source (20 pages) (**Novembre 2027**)
+    1. État de la question
+        1. Temples et sanctuaires de Britannia
+        2. Tournant spatial
+        3. Web sémantique et données ouvertes liées
+    2. Problématique (5 pages)
+    3. Sources (5 pages)
+    4. Méthodologie (10 pages)
+        1. Analyse spatiale et création d’un catalogue numérique
+        2. Wikidata comme gazetteer
+3. Lieux de culte de l’âge de Fer briton (50 pages) (**Octobre-Novembre 2026**)
+    1. Les Celtes, un concept historique toujours accepté?
+    2. Religions britonnes
+        1. Aniconisme
+        2. Atectonisme
+        3. Le problème des sources littéraires
+        4. L’apport des sources archéologiques
+    3. Sanctuaires britons : description du corpus
+        1. Contexte spatial
+            1. Fermes
+            2. Habitats
+            3. Sites funéraires
+            4. Collines fortifiées
+            5. Environnements inconnus
+        2. Morphologie et nature des sanctuaires
+            1. Cairn
+            2. Dispersion d’artefacts
+            3. Enceintes
+            4. Structures architecturales et bâtiments
+                1. Formes et matériaux
+        3. Analyse spatio-temporelle
+            1. Hétérogénéité et évolution non-linéaire des sanctuaires
+            2. Schémas spatiaux régionaux
+    4. Conclusion
+4. Temples et sanctuaires romains : description du corpus (60 pages) (**Décembre-Février 2027**)
+    1. Contexte spatial
+        1. Villas
+        2. Grottes
+        3. Forts et vici
+        4. Fermes et systèmes agraires
+        5. Collines fortifiées
+        6. Industries (céramique, carrière, métal)
+        7. Sites funéraires
+        8. Villes et petites villes
+        9. Villes routières et villages
+        10. Environnements inconnus
+    2. Morphologie et nature des temples et sanctuaires
+        1. Cairn
+        2. Dispersion d’artefacts
+        3. Enceintes
+        4. Structures architecturales et bâtiments
+    3. Conclusion
+5. Études de cas (analyse spatiale) (50 pages) (**Mars-Avril 2027**)
+    1. Temple/sanctuaire #1, région 1
+    2. Temple/sanctuaire #2, région 1
+    3. Temple/sanctuaire #3, région 1
+    4. Conclusion
+6. Étude régionale (analyse spatiale) (50 pages) (**Mai-Juin 2027**)
+    1. Étude de cas, région 1
+    2. Conclusion
+7. Étude de Britannia (analyse spatiale) (50 pages) (**Juillet-Août 2027**)
+    1. Hétérogénéité et évolution non-linéaire des sanctuaires
+    2. Schémas spatiales régionaux
+    3. Conclusion
+8. Humanités numériques et la production de connaissances spatiales (analyse critique de mon approche numérique) (40 pages) (**Septembre-Octobre 2027**)
+    1. Utilisation de Wikidata
+        1. Avantages
+        2. Désavantages
+        3. Solutions(?)
+        4. Comparaison avec d’autres plateformes numériques
+            1. tDAR
+            2. ArkeoGIS/ArkeOpen
+            3. OpenAtlas (?)
+            4. Arches (?)
+            5. Open Context (?)
+            6. ADS (?)
+    2. Comparaison avec d’autres catalogues numériques
+        1. Pleiades
+        2. The Heritage Gazetteer of Libya
+        3. World Heritage Gazetteer (?)
+    3. Utilisation de Quarto (?)
+9. Conclusion (10 pages) (**Décembre 2027**)
+10. Appendice papier des temples et sanctuaires (**Décembre 2027**)
+
+## Questions générales de thèse
+
+1. Comment les lieux de culte s'inscrivent-ils dans leurs environnements spatiaux?
+
+    1. Comment les lieux de culte s'articulent-ils aux établissements humains, aux activités économiques, aux voies de communication et aux éléments naturels?
+    2. Leur implantation varie-t-elle selon les types d'environnement?
+    3. Comment ces relations évoluent-elles au cours du temps?
+
+Je cherche à comprendre en fait comment les caractéristiques d'un contexte local peut influencer ou modifier l'espace religieux
+
+
+2. Comment les particularités locales d'un lieu de culte s'articulent-elles aux dynamiques régionales et provinciales?
+
+    1. Des configurations spatiales similaires apparaissent-elles dans différentes régions de Britannia?
+    2. Les différences régionales correspondent-elles à des variations dans les formes d'habitations, les paysages ou les réseaux de communication?
+    3. Les différences régionales correspondent-elles à des variations dans les formes d'habitations, de territoire ou les réseaux de communication?
+    4. Certaines formes de lieux de culte sont-elles largement répandues, tandis que d'autres restent associées à des contextes particuliers?
+
+Je cherche à examiner les interactions entre le local et les autres échelles, par exemple régionale, provinciale, ou même impériale
+
+
+3. Comment les configurations spatiales et la nature des lieux de culte se transforment-elles entre l'âge du Fer et l'époque romaine?
+
+    1. Quelles différences observe-t-on entre les corpus de l'âge du Fer et de l'époque romaine concernant les formes des lieux de culte et leurs contextes spatiaux?
+    2. Les lieux de culte de l'époque romaine apparaissent-ils dans des environnements similaires à ceux de l'âge du Fer?
+    3. Dans quelle mesure les transformations observées peuvent-elles être interprétées comme des réorganisations organisées (par l'Empire) des paysages religieux?
+
+Je cherche à comprendre comment les lieux de culte se modifient avec l'influence de l'Empire romain et des influences culturelles et architecturales des autres provinces
+
+## Questions spécifiques aux chapitres
+
+### Chapitre 3: Lieux de culte de l'âge du Fer briton
+
+But=caractériser les formes des lieux de culte et leurs relations avec les environnements de l'âge du Fer, afin de comprendre la diversité des configurations religieuses de cette période
+
+Questions du chapitre:
+
+1. **Quelles formes prennent les lieux de culte de l'âge du Fer briton, et comment leurs caractéristiques matérielles et leurs contextes spatiaux témoignent-ils de la diversité des pratiques religieuses?**
+2. Dans quelle mesure leurs formes et leurs contextes spatiaux témoignent-ils de la diversité des pratiques religieuses?
+3. Observe-t-on des variations régionales dans les formes de sanctuaires et leurs relations avec les établissements humains?
+4. Est-ce qu'il existe une évolution linéaire les lieux de culte au cours de l'âge du Fer, et que nous apprend cette évolution sur la diversité des pratiques religieuses?
+
+### Chapitre 4: Temples et sanctuaires romains : description du corpus
+
+But=caractériser le corpus romain et identifier la natures et les configurations spatiales de la province.
+
+Questions du chapitre:
+
+1. Quelles formes et quels contextes caractérisent les lieux de culte de Britannia, et quelles variations observe-t-on dans leur distribution spatiale?
+2. Comment leur distribution varie-t-elle selon les types d'habitats et d'environnements?
+3. Dans quelle mesure les formes architecturales et les contextes d'implantation varient-ils au sein de la province?
+4. Quelles tendances spatiales ressortent du corpus, et quelles limites documentaires affectent leur interprétation?
+
+
+### Chapitre 5: Études de cas : analyse spatiale
+
+Comment les caractéristiques matérielles et spatiales d'un lieu de culte témoignent-elles de la manière dont les pratiques religieuses s'inscrivent dans un contexte local particulier?
+
+
+### Chapitre 8: Humanités numériques et la production de connaissances spatiales
+
+Questions du chapitre:
+
+1. Qu’est-ce que le choix de Wikidata comme infrastructure de données change à notre manière de produire des connaissances archéologiques?
+2. Comment la modélisation des données influence-t-elle la connaissance archéologique?
+3. Comment la production collaborative des données transforme-t-elle le travail de recherche?
+4. Quelles connaissances peut-on produire grâce à Wikidata, et quelles sont ses limites?
+
+
+
+::: {.content-visible when-format="html"}
+```{=html}
+<style>
+  .gantt-wrap {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #1a1a1a;
+    padding: 1.5rem 0;
+    width: calc(100% + 180px);
+  }
+  .gantt-header {
+    display: flex; align-items: baseline; justify-content: space-between;
+    margin-bottom: 1.25rem; flex-wrap: wrap; gap: 8px;
+  }
+  .gantt-title { font-size: 20px; font-weight: 600; color: #1a1a1a; }
+  .gantt-subtitle { font-size: 13px; color: #6b7280; margin-top: 3px; }
+  .legend {
+    display: flex; gap: 16px; align-items: center;
+    flex-wrap: wrap; margin-bottom: 1.25rem;
+    font-size: 12px; color: #6b7280;
+  }
+  .legend-dot {
+    width: 10px; height: 10px; border-radius: 2px;
+    display: inline-block; margin-right: 4px;
+  }
+  .gantt-container { width: 100%; overflow-x: auto; }
+  .gantt-inner { position: relative; width: 100%; min-width: 2400px; }
+  .gantt-table { width: 100%; border-collapse: collapse; }
+  .gantt-table thead th {
+    font-size: 12px; font-weight: 500; color: #6b7280;
+    padding: 4px 6px; text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .gantt-table thead th.label-col {
+    text-align: left; width: 150px; min-width: 150px; padding-left: 0;
+  }
+  .gantt-table thead th.timeline-col { padding: 4px 0; text-align: left; }
+  .gantt-table thead th.pages-col { width: 80px; min-width: 80px; }
+  .gantt-table thead th.deadline-col { width: 90px; min-width: 90px; text-align: left; }
+  .gantt-table thead th.label-col,
+  .label-cell {
+    position: sticky; left: 0; z-index: 5;
+    background: #fff;
+  }
+  .gantt-row { border-bottom: 1px solid #f3f4f6; }
+  .gantt-row:hover { background: #fafafa; }
+  .gantt-row:hover .label-cell { background: #fafafa; }
+  .label-cell {
+    padding: 8px 8px 8px 0; font-size: 13px;
+    width: 150px; min-width: 150px;
+    vertical-align: middle; line-height: 1.4;
+  }
+  .chap-num { font-weight: 600; font-size: 11px; color: #9ca3af; }
+  .chap-name { font-weight: 400; color: #374151; }
+  .bar-cell { padding: 6px 0; vertical-align: middle; position: relative; }
+  .bar-bg {
+    height: 28px; border-radius: 4px; position: relative;
+    overflow: hidden; background: #EEEDFE;
+  }
+  .bar-fill {
+    height: 100%; border-radius: 4px; position: absolute;
+    left: 0; top: 0; background: #1D9E75;
+    transition: width 0.4s ease;
+  }
+  .bar-outline {
+    position: absolute; left: 0; top: 0; height: 100%; width: 100%;
+    border-radius: 4px; border: 2px solid #7F77DD; pointer-events: none;
+  }
+  .bar-pct {
+    position: absolute; right: 8px; top: 50%;
+    transform: translateY(-50%);
+    font-size: 11px; font-weight: 600; color: #4A3F8F;
+    pointer-events: none; white-space: nowrap;
+  }
+  .pages-cell {
+    padding: 6px 4px; vertical-align: middle;
+    width: 80px; min-width: 80px;
+  }
+  .pages-input-wrap { display: flex; align-items: center; gap: 5px; font-size: 12px; }
+  .phd-input {
+    width: 34px; font-size: 12px; padding: 4px 4px;
+    text-align: center;
+    border: 1px solid #d1d5db !important;
+    border-radius: 6px !important;
+    background: #ffffff !important;
+    color: #1a1a1a !important;
+    outline: none !important;
+    box-shadow: none !important;
+    -webkit-appearance: none;
+    appearance: none;
+    pointer-events: auto !important;
+    position: relative;
+    z-index: 10;
+  }
+  .phd-input:focus {
+    border-color: #7F77DD !important;
+    outline: none !important;
+  }
+  .pages-input-wrap .slash { color: #d1d5db; }
+  .pages-input-wrap .total { color: #6b7280; font-weight: 500; }
+  .deadline-cell {
+    padding: 6px 6px 6px 6px; vertical-align: middle;
+    font-size: 11px; white-space: nowrap;
+    width: 90px; min-width: 90px;
+  }
+  .deadline-pill {
+    display: inline-block; padding: 2px 8px; border-radius: 20px;
+    font-size: 11px; font-weight: 500;
+    background: #EEEDFE; color: #4A3F8F;
+  }
+  .deadline-pill.past { background: #E1F5EE; color: #0F6E56; }
+  .deadline-pill.soon { background: #FAECE7; color: #993C1D; }
+  .today-line {
+    position: absolute; width: 2px; bottom: 0;
+    background: #D85A30; z-index: 4; pointer-events: none;
+  }
+  .summary-bar {
+    margin-top: 1.5rem; padding: 1rem 1.25rem;
+    background: #f9fafb; border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    display: flex; gap: 24px; flex-wrap: wrap; align-items: center;
+  }
+  .summary-stat { text-align: center; }
+  .summary-stat .val { font-size: 22px; font-weight: 600; }
+  .summary-stat .lbl { font-size: 12px; color: #6b7280; margin-top: 2px; }
+  .global-bar-wrap { flex: 1; min-width: 160px; }
+  .global-bar-wrap .glbl-label { font-size: 12px; color: #6b7280; margin-bottom: 6px; }
+  .global-bar { height: 10px; border-radius: 5px; background: #EEEDFE; overflow: hidden; }
+  .global-bar-fill { height: 100%; border-radius: 5px; background: #1D9E75; transition: width 0.4s; }
+  .month-header-row { position: relative; height: 20px; width: 100%; }
+  .month-lbl {
+    position: absolute; top: 0; height: 100%;
+    border-left: 1px solid #d1d5db;
+    padding-left: 5px; text-align: left;
+    font-size: 11px; line-height: 20px; color: #6b7280;
+    overflow: hidden; white-space: nowrap; box-sizing: border-box;
+  }
+  .save-notice { font-size: 11px; color: #9ca3af; margin-top: 0.75rem; text-align: right; }
+</style>
+
+<div class="gantt-wrap" id="ganttWrap">
+  <div class="gantt-header">
+    <div>
+      <div class="gantt-title">Progression de la thèse</div>
+      <div class="gantt-subtitle">Fin prévue : décembre 2027 &nbsp;·&nbsp; 365 pages au total</div>
+    </div>
+  </div>
+
+  <div class="legend">
+    <span><span class="legend-dot" style="background:#1D9E75"></span>Pages rédigées</span>
+    <span><span class="legend-dot" style="background:#EEEDFE;border:2px solid #7F77DD"></span>Période cible</span>
+    <span><span class="legend-dot" style="background:#D85A30"></span>Aujourd'hui</span>
+  </div>
+
+  <div class="gantt-container">
+    <div class="gantt-inner" id="ganttInner">
+      <table class="gantt-table" id="ganttTable">
+        <thead>
+          <tr>
+            <th class="label-col">Chapitre</th>
+            <th class="timeline-col" id="timelineHeader"></th>
+            <th class="pages-col">Pages</th>
+            <th class="deadline-col">Échéance</th>
+          </tr>
+        </thead>
+        <tbody id="ganttBody"></tbody>
+      </table>
+      <div class="today-line" id="todayLine"></div>
+    </div>
+  </div>
+
+  <div class="summary-bar" id="summaryBar"></div>
+  <div class="save-notice">Progression sauvegardée automatiquement dans votre navigateur</div>
+</div>
+
+<script>
+(function() {
+  var chapters = [
+    { num: "1",  name: "Introduction",  pages: 15, start: "2027-11-01", end: "2027-11-30" },
+    { num: "2",  name: "État de la question, méthodologie, source ",  pages: 40, start: "2027-11-01", end: "2027-11-30" },
+    { num: "3",  name: "Lieux de culte de l’âge de Fer briton ",  pages: 50,  start: "2026-10-01", end: "2026-11-30" },
+    { num: "4",  name: "Temples et sanctuaires romains : description du corpus ",  pages: 60, start: "2026-12-01", end: "2027-03-01" },
+    { num: "5",  name: "Études de cas (analyse spatiale) ",  pages: 50,  start: "2027-03-01", end: "2027-04-30" },
+    { num: "6",  name: "Étude régionale (analyse spatiale)", pages: 50, start: "2027-05-03", end: "2027-06-30" },
+    { num: "7",  name: "Étude de Britannia (analyse spatiale)",  pages: 50, start: "2027-07-01", end: "2027-08-31" },
+    { num: "8",  name: "Humanités numériques et la production de connaissances spatiales",  pages: 40, start: "2027-09-01", end: "2027-10-29" },
+    { num: "9",  name: "Conclusion",  pages: 10, start: "2027-12-01", end: "2027-12-31" },
+    { num: "10", name: "Appendice",  pages: 0, start: "2027-12-01", end: "2027-12-31" },
+  ];
+
+  var STATE_KEY = "gantt_phd_pages_v4";
+
+  // Toutes les dates sont lues à l'heure locale, pour éviter un décalage d'un jour avec l'UTC
+  function parseLocal(str) {
+    var p = str.split("-");
+    return new Date(+p[0], +p[1] - 1, +p[2]);
+  }
+
+  var today  = new Date();
+  today.setHours(0, 0, 0, 0);
+  var tStart = new Date(2026, 6, 1);   // 1er juillet 2026
+  var tEnd   = new Date(2028, 0, 1);   // fin de décembre 2027
+  var totalMs = tEnd - tStart;
+
+  var pagesDone = {};
+  try { var s = localStorage.getItem(STATE_KEY); if (s) pagesDone = JSON.parse(s); } catch(e) {}
+
+  function save() { try { localStorage.setItem(STATE_KEY, JSON.stringify(pagesDone)); } catch(e) {} }
+
+  function pctOfDate(d) {
+    return Math.max(0, Math.min(100, ((d - tStart) / totalMs) * 100));
+  }
+
+  function todayPct() { return pctOfDate(today); }
+
+  function pct(dateStr) { return pctOfDate(parseLocal(dateStr)); }
+
+  function fmtMonth(d) {
+    var s = d.toLocaleDateString("fr-FR", { month: "long" });
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
+
+  function fmtDeadline(dateStr) {
+    return parseLocal(dateStr).toLocaleDateString("fr-FR", { month: "short", year: "numeric" });
+  }
+
+  function pillClass(endStr) {
+    var diff = (parseLocal(endStr) - today) / 86400000;
+    if (diff < 0)  return "past";
+    if (diff < 30) return "soon";
+    return "";
+  }
+
+  function monthStarts() {
+    var months = [];
+    var cur = new Date(tStart);
+    while (cur < tEnd) { months.push(new Date(cur)); cur = new Date(cur.getFullYear(), cur.getMonth() + 1, 1); }
+    return months;
+  }
+
+  // Fond des cellules : un trait vertical au début de chaque mois
+  function gridBackground() {
+    return monthStarts().map(function(m) {
+      return "linear-gradient(#eceef1,#eceef1) " + pctOfDate(m).toFixed(3) + "% 0 / 1px 100% no-repeat";
+    }).join(",");
+  }
+
+  function buildTimeline() {
+    var th = document.getElementById("timelineHeader");
+    var months = monthStarts();
+    var html = '<div class="month-header-row">';
+    months.forEach(function(m, i) {
+      var left  = pctOfDate(m);
+      var right = (i + 1 < months.length) ? pctOfDate(months[i + 1]) : 100;
+      var label = fmtMonth(m);
+      if (i === 0 || m.getMonth() === 0) label += " " + m.getFullYear();
+      html += '<span class="month-lbl" style="left:' + left.toFixed(3) + '%;width:' + (right - left).toFixed(3) + '%;">' + label + '</span>';
+    });
+    th.innerHTML = html + "</div>";
+  }
+
+  function buildRows() {
+    var tbody = document.getElementById("ganttBody");
+    var grid = gridBackground();
+    tbody.innerHTML = "";
+    chapters.forEach(function(ch, i) {
+      var left  = pct(ch.start);
+      var width = Math.max(2, pct(ch.end) - left);
+      var done  = pagesDone[i] || 0;
+      var fp    = ch.pages > 0 ? Math.min(100, (done / ch.pages) * 100) : 0;
+      var pc    = pillClass(ch.end);
+      var tr = document.createElement("tr");
+      tr.className = "gantt-row";
+      tr.innerHTML =
+        '<td class="label-cell">' +
+          '<span class="chap-num">Ch.\u00a0' + ch.num + '</span><br>' +
+          '<span class="chap-name">' + ch.name + '</span>' +
+        '</td>' +
+        '<td class="bar-cell" style="background:' + grid + ';">' +
+          '<div style="margin-left:' + left.toFixed(2) + '%;width:' + width.toFixed(2) + '%;">' +
+            '<div class="bar-bg">' +
+              '<div class="bar-fill" id="fill_' + i + '" style="width:' + fp.toFixed(1) + '%;"></div>' +
+              '<div class="bar-outline"></div>' +
+              '<span class="bar-pct" id="pct_' + i + '">' + (done > 0 ? Math.round(fp) + "%" : "") + '</span>' +
+            '</div>' +
+          '</div>' +
+        '</td>' +
+        '<td class="pages-cell">' +
+          '<div class="pages-input-wrap">' +
+            '<input class="phd-input" type="text" inputmode="numeric" pattern="[0-9]*" ' +
+              'value="' + (done > 0 ? done : "") + '" placeholder="0" id="inp_' + i + '" ' +
+              'autocomplete="off" aria-label="Pages rédigées pour ' + ch.name + '">' +
+            '<span class="slash">/</span>' +
+            '<span class="total">' + ch.pages + '</span>' +
+          '</div>' +
+        '</td>' +
+        '<td class="deadline-cell">' +
+          '<span class="deadline-pill ' + pc + '">' + fmtDeadline(ch.end) + '</span>' +
+        '</td>';
+      tbody.appendChild(tr);
+    });
+  }
+
+  function buildSummary() {
+    var totalPg   = chapters.reduce(function(s,c){ return s+c.pages; }, 0);
+    var writtenPg = chapters.reduce(function(s,c,i){ return s+(pagesDone[i]||0); }, 0);
+    var pctDone   = totalPg > 0 ? Math.round((writtenPg/totalPg)*100) : 0;
+    var chapsDone = chapters.filter(function(c,i){ return (pagesDone[i]||0)>=c.pages; }).length;
+    document.getElementById("summaryBar").innerHTML =
+      '<div class="summary-stat"><div class="val" style="color:#1D9E75">' + writtenPg + '</div><div class="lbl">pages rédigées</div></div>' +
+      '<div class="summary-stat"><div class="val">' + totalPg + '</div><div class="lbl">pages totales</div></div>' +
+      '<div class="summary-stat"><div class="val">' + chapsDone + '/' + chapters.length + '</div><div class="lbl">chapitres complétés</div></div>' +
+      '<div class="global-bar-wrap">' +
+        '<div class="glbl-label">Progression globale &mdash; <strong>' + pctDone + '%</strong></div>' +
+        '<div class="global-bar"><div class="global-bar-fill" style="width:' + pctDone + '%;"></div></div>' +
+      '</div>';
+  }
+
+  function ganttUpdate(i, val) {
+    var n = Math.max(0, Math.min(chapters[i].pages, parseInt(val) || 0));
+    pagesDone[i] = n;
+    save();
+    var fp = chapters[i].pages > 0 ? Math.min(100, (n / chapters[i].pages) * 100) : 0;
+    var fillEl = document.getElementById("fill_" + i);
+    var pctEl  = document.getElementById("pct_"  + i);
+    if (fillEl) fillEl.style.width = fp.toFixed(1) + "%";
+    if (pctEl)  pctEl.textContent  = n > 0 ? Math.round(fp) + "%" : "";
+    buildSummary();
+  }
+
+  function attachListeners() {
+    chapters.forEach(function(ch, i) {
+      var inp = document.getElementById("inp_" + i);
+      if (!inp) return;
+      inp.addEventListener("input",  function() { ganttUpdate(i, this.value); });
+      inp.addEventListener("change", function() { ganttUpdate(i, this.value); });
+    });
+  }
+
+  // Une seule ligne verticale posée par-dessus tout le tableau :
+  // elle traverse les traits horizontaux entre les chapitres
+  function positionToday() {
+    var table = document.getElementById("ganttTable");
+    var cell  = document.querySelector(".bar-cell");
+    var line  = document.getElementById("todayLine");
+    if (!table || !cell || !line) return;
+    var x = table.offsetLeft + cell.offsetLeft + (todayPct() / 100) * cell.offsetWidth;
+    line.style.left = (x - 1) + "px";
+    line.style.top  = table.tHead.offsetHeight + "px";
+  }
+
+  buildTimeline();
+  buildRows();
+  buildSummary();
+  attachListeners();
+  positionToday();
+
+  window.addEventListener("resize", positionToday);
+  window.addEventListener("load", positionToday);
+  if (window.ResizeObserver) {
+    new ResizeObserver(positionToday).observe(document.getElementById("ganttTable"));
+  }
+
+  // Centre la frise sur la ligne d'aujourd'hui à l'ouverture
+  var sc   = document.querySelector(".gantt-container");
+  var cell = document.querySelector(".bar-cell");
+  var tbl  = document.getElementById("ganttTable");
+  if (sc && cell) {
+    var x = tbl.offsetLeft + cell.offsetLeft + (todayPct() / 100) * cell.offsetWidth;
+    sc.scrollLeft = Math.max(0, x - sc.clientWidth / 2);
+  }
+
+})();
+</script>
+```
+:::
+

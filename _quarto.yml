@@ -11,9 +11,9 @@ book:
     - index.qmd
     - resume.qmd
     - remerciement.qmd
-    - intro.qmd
-    - fer.qmd
-    - dh.qmd
+    - chapters/intro.qmd
+    - chapters/fer.qmd
+    - chapters/dh.qmd
     - references.qmd
 
   page-footer: 
@@ -36,19 +36,24 @@ format:
         \setlength{\beforeepigraphskip}{-2em}
         \setlength{\afterepigraphskip}{1em}
     documentclass: dms
+    mainfont: LibertinusSerif-Regular.otf
+    mainfontoptions:
+      - BoldFont=LibertinusSerif-Bold.otf
+      - ItalicFont=LibertinusSerif-Italic.otf
+      - BoldItalicFont=LibertinusSerif-BoldItalic.otf
     classoption:
       - 12pt
       - twoside
       - openany
       - phd
-    pdf-engine: pdflatex
+    pdf-engine: xelatex
     header-includes:
-      - \usepackage[T1]{fontenc}
-      - \usepackage{lmodern}
       - \usepackage{etoolbox}
       - \usepackage[margin=2.5cm]{geometry}
-      - \DeclareUnicodeCharacter{1D52}{\textsuperscript{o}}
       - \DeclareSymbolFont{largesymbols}{OMX}{cmex}{m}{n}
+      - \usepackage{newunicodechar}
+      - \newunicodechar{ᵉ}{e}
+      - \newunicodechar{ᵒ}{o}
       - \francais
       - \renewcommand{\baselinestretch}{1.5}
       - \makeatletter\patchcmd{\@footnotetext}{\footnotesize}{\renewcommand{\baselinestretch}{1}\footnotesize}{}{}\makeatother

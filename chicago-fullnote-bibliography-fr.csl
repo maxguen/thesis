@@ -1219,16 +1219,7 @@
         <if type="entry-encyclopedia" variable="DOI" match="all">
           <date variable="accessed" form="text" prefix="consulté le "/>
         </if>
-        <else-if type="entry-encyclopedia" variable="URL" match="all">
-          <date variable="accessed" form="text" prefix="consulté le "/>
-        </else-if>
         <else-if type="entry-dictionary" variable="DOI" match="all">
-          <date variable="accessed" form="text" prefix="consulté le "/>
-        </else-if>
-        <else-if type="entry-dictionary" variable="URL" match="all">
-          <date variable="accessed" form="text" prefix="consulté le "/>
-        </else-if>
-        <else-if type="report" variable="URL" match="all">
           <date variable="accessed" form="text" prefix="consulté le "/>
         </else-if>
       </choose>
@@ -1257,9 +1248,6 @@
                <text variable="DOI" prefix="https://doi.org/"/>
               </group>
             </if>
-            <else>
-              <text variable="URL" prefix=". "/>
-            </else>
           </choose>
         </if>
       </choose>
@@ -1270,16 +1258,7 @@
       <if type="entry-encyclopedia" variable="DOI" match="all">
         <date variable="accessed" form="text" prefix="Consulté le "/>
       </if>
-      <else-if type="entry-encyclopedia" variable="URL" match="all">
-        <date variable="accessed" form="text" prefix="Consulté le "/>
-      </else-if>
       <else-if type="entry-dictionary" variable="DOI" match="all">
-        <date variable="accessed" form="text" prefix="Consulté le "/>
-      </else-if>
-      <else-if type="entry-dictionary" variable="URL" match="all">
-        <date variable="accessed" form="text" prefix="Consulté le "/>
-      </else-if>
-      <else-if type="report" variable="URL" match="all">
         <date variable="accessed" form="text" prefix="Consulté le "/>
       </else-if>
     </choose>
@@ -1311,9 +1290,6 @@
                <text variable="DOI" prefix="https://doi.org/"/>
               </group>
             </if>
-            <else>
-              <text variable="URL"/>
-            </else>
           </choose>
         </if>
       </choose>

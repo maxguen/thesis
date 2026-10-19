@@ -144,11 +144,11 @@
 \edef\dmscontentsnamefr{Table des mati\noexpand\`eres}
 \edef\dmscontentsnameen{Contents}
 
-\edef\revuemsgfr{Cet article a \noexpandét\noexpandé soumis dans }
+\edef\revuemsgfr{Cet article a \noexpand\'et\noexpand\'e soumis dans }
 \edef\revuemsgen{This article was submitted in }
 
 \edef\contribmsgfr{Les principales contributions de
-  \noexpand\authors\ \noexpand\`a cet article sont pr\noexpandésent\noexpandées.}
+  \noexpand\authors\ \noexpand\`a cet article sont pr\noexpand\'esent\noexpand\'ees.}
 \edef\contribmsgen{The main contributions of
   \noexpand\authors\ for this articles are presented.}
 

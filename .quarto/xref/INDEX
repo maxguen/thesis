@@ -37,5 +37,14 @@
   },
   "fer.qmd": {
     "fer.html": "df1514ed"
+  },
+  "chapters/fer.qmd": {
+    "fer.html": "6740abd1"
+  },
+  "chapters/intro.qmd": {
+    "intro.html": "097a314f"
+  },
+  "chapters/dh.qmd": {
+    "dh.html": "e595f101"
   }
 }

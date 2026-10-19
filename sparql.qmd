@@ -4,34 +4,53 @@
 
 ### Sites archéologiques
 
+#### Événement clé des sites archéologiques avec date de début et date de fin
 
+```         
+SELECT DISTINCT ?item ?itemLabel ?eventLabel ?start ?end
+WHERE
+{
+  ?item wdt:P527 ?culte.
+  ?culte wdt:P527 ?sanctuaire.
+  ?sanctuaire wdt:P31 wd:Q697295;
+              wdt:P2348 wd:Q277399.
+
+  ?item p:P793 ?statement.
+  ?statement ps:P793 ?event;
+             pq:P580 ?start;
+             pq:P582 ?end.
+
+  SERVICE wikibase:label {
+    bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en".
+  }
+}
+ORDER BY ?start
+```
 
 ### Sites religieux
 
-#### Carte sanctuaires groupés par leur type de lieu environnant
+#### Carte sites religieux groupés par leur type de lieu immédiat
 
-````
-#defaultView:Map
-SELECT DISTINCT ?item ?itemLabel ?geo ?lieuLabel ?layerLabel WHERE {
+```         
+SELECT DISTINCT ?item ?itemLabel ?geo ?layerLabel WHERE {
   ?item wdt:P31 wd:Q105889895;
-        wdt:P5008 wd:Q133504605;
-        wdt:P2348 wd:Q277399.
+    wdt:P5008 wd:Q133504605;
+    wdt:P2348 wd:Q277399.
   OPTIONAL { ?item wdt:P625 ?geo. }
-  OPTIONAL { ?item wdt:P7153 ?lieu. }
+  OPTIONAL {
+    ?item p:P7153 ?statement.
+    ?statement ps:P7153 ?lieu;
+      pq:P2348 wd:Q277399.
+  }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
-  BIND(
-    IF(BOUND(?lieu) && STRSTARTS(STR(?lieu), "http://www.wikidata.org/.well-known/genid/"),
-       "Lieu inconnu",
-       COALESCE(?lieuLabel, ?lieu, "Lieu inconnu"))
-    AS ?layer
-  )
+  BIND(IF((BOUND(?lieu)) && (STRSTARTS(STR(?lieu), "http://www.wikidata.org/.well-known/genid/")), "Lieu inconnu", COALESCE(?lieuLabel, ?lieu, "Lieu inconnu")) AS ?layer)
 }
 ORDER BY (?layer)
-````
+```
 
-#### Sanctuaires par leur date de fondation
+#### Sites religieux par leur date de fondation
 
-````
+```         
 SELECT ?item ?itemLabel ?geo ?foundation ?earliestDate ?latestDate WHERE {
   ?item wdt:P31 wd:Q105889895;
         wdt:P5008 wd:Q133504605;
@@ -53,11 +72,11 @@ SELECT ?item ?itemLabel ?geo ?foundation ?earliestDate ?latestDate WHERE {
   OPTIONAL { ?item wdt:P625 ?geo. }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
 }
-````
+```
 
-#### Sanctuaires par leur date de destruction
+#### Sites religieux par leur date de destruction
 
-````
+```         
 SELECT ?item ?itemLabel ?geo ?destruction ?earliestDate ?latestDate WHERE {
   ?item wdt:P31 wd:Q105889895;
         wdt:P5008 wd:Q133504605;
@@ -79,11 +98,11 @@ SELECT ?item ?itemLabel ?geo ?destruction ?earliestDate ?latestDate WHERE {
   OPTIONAL { ?item wdt:P625 ?geo. }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
 }
-````
+```
 
-#### Requête fusionnée, sanctuaires par leur date de fondation et destruction
+#### Requête fusionnée, sites religieux par leur date de fondation et destruction
 
-````
+```         
 SELECT DISTINCT ?item ?itemLabel ?geo
                 ?foundation ?earliestFoundation ?latestFoundation
                 ?destruction ?earliestDestruction ?latestDestruction WHERE {
@@ -132,7 +151,131 @@ SELECT DISTINCT ?item ?itemLabel ?geo
   OPTIONAL { ?item wdt:P625 ?geo. }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
 }
-````
+```
 
-#### Sanctuaires
+### Sanctuaires
 
+#### Sanctuaires par leur date de découverte
+
+```         
+#defaultView:Timeline
+SELECT ?item ?itemLabel ?discovery
+WHERE
+{
+  ?item wdt:P31 wd:Q697295;
+        wdt:P5008 wd:Q133504605;
+        wdt:P2348 wd:Q277399;
+        wdt:P575 ?discovery.   
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
+}
+ORDER BY ?discovery
+```
+
+#### Sanctuaire par leur critère d'inclusion
+
+```         
+SELECT ?item ?itemLabel ?criterionLabel
+WHERE
+{
+  ?item wdt:P31 wd:Q697295;
+        wdt:P5008 wd:Q133504605;
+        wdt:P2348 wd:Q277399;
+        p:P366 ?usage.
+  ?usage ps:P366 wd:Q111286333;
+         pq:P1013 ?criterion.
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
+}
+```
+
+#### Sanctuaire par leur degré de certitude
+
+```         
+SELECT ?item ?itemLabel ?certitudeLabel
+WHERE
+{
+  ?item wdt:P31 wd:Q697295;
+        wdt:P5008 wd:Q133504605;
+        wdt:P2348 wd:Q277399;
+        p:P366 ?usage.
+  ?usage ps:P366 wd:Q111286333;
+         pq:P5102 ?certitude.
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
+}
+```
+
+
+## Période romaine
+
+### Sanctuaires
+
+#### Carte sites religieux groupés par leur type de lieu immédiat
+
+```
+# Temples and shrines by their primary type of evidence
+#defaultView:Map
+SELECT DISTINCT ?item ?itemLabel ?geo ?lieuLabel ?layer WHERE {
+  {
+    SELECT DISTINCT ?item ?geo ?criterion ?lieuLabel WHERE {
+      ?item wdt:P5008 wd:Q133504605;
+        p:P7153 ?statement.
+  ?statement ps:P7153 ?lieu;
+             pq:P2348 wd:Q131987978.
+      OPTIONAL { ?item wdt:P625 ?geo. }
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
+    }
+  }
+  BIND(?criterionLabel AS ?layer)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
+    BIND(IF((BOUND(?lieu)) && (STRSTARTS(STR(?lieu), "http://www.wikidata.org/.well-known/genid/")), "Lieu inconnu", COALESCE(?lieuLabel, ?lieu, "Lieu inconnu")) AS ?layer)
+}
+ORDER BY (?lieuLabel)
+```
+
+#### Forme et nature des sanctuaire
+
+```
+SELECT ?item ?itemLabel ?criterionLabel
+WHERE
+{
+  ?item wdt:P31 ?type;
+        wdt:P5008 wd:Q133504605;
+        wdt:P2348 wd:Q131987978;
+        p:P366 ?usage.
+  ?usage ps:P366 wd:Q111286333;
+         pq:P1013 ?criterion.
+    VALUES ?type { 
+    wd:Q44539 #temple
+    wd:Q697295 #shrine
+    wd:Q1151014 #mithraeum
+    wd:Q1492515 #Romano-Celtic temple
+  }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en". }
+}
+```
+
+- villa (Q3950)=villa romaine 
+- farm (Q131596)=farm ou farmstead 
+- town (Q3957)=Roman town 
+- small town (Q129098277)=Roman small town
+- roadside settlement (Q139091434)=Roman roadside settlement
+- hillfort (Q744099)=hillfort
+- fort (Q1785071)=Roman fort
+- cave (Q35509)=cave
+- funerary site (Q140136723)=funerary site
+- pottery manufactory (Q113297328)=pottery production site
+- quarry (Q188040)=quarry
+- village (Q532)=Roman village
+- settlement (Q486972)=settlement in Iron Age
+- field system (Q5447132)=field system
+- metallurgical workshop (Q141544612)=metallurgical workshop
+
+
+Prendre Pedwell Hill, Speedwell comme un étude de cas pour montrer comment diverses ressources peuvent être entrecroisés? Heritage gateway nous donne un record local et national, ADS a un geophysic report du settlement à côté(https://historicengland.org.uk/listing/heritage-gateway/results/record/7ae57b43-b498-445d-8bed-e1e4f9b8947c/49298), PAS nous montre pleins de trouvailles qui suggère un temple avec beaucoup de brooches et de coins. Stratton Farm, Godstone aussi serait intéressant
+
+- Voir vérifier que les small town sont bien des small town et que les town sont bien des towns grâce à Millet 1990 et Wacher 1995 pour les villes
+
+- Montrer aussi dans la thèse que même si dans mon gazetteer, ça dit que l'environnement est inconnu, c'est que c'est des fois une relique d'anciens gazetteers/exclusions de sites environnants qui sont considérés par les archéologues à part car pas fouillés en même temps. Par exemple, temple
+
+- Mes deux couches de mon projet QGIS ne sont pas dans la bonne projection, mais quand je les change, ça part en couilles, quoi faire
+
+- temple de Priddy, la localisation exacte est 51.258132,-2.6731539
