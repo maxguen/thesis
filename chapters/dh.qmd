@@ -1,7 +1,0 @@
-# Working with DH
-
-## Wikidata
-
-Depuis sa création en 2012, Wikidata est devenu la plus grande base de connaissances librement accessibles sur le web[^dh-1]. 
-
-[^dh-1]: [@vrandecic2013; @vrandecic2014; @vrandecic2023]

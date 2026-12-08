@@ -7,7 +7,9 @@ contributes:
     - epigraph.lua
   formats:
     html:
-      css: epigraph.css
+      css: filters/style.css
     pdf:
       include-in-header:
         - file: epigraph.tex
+source: andrewheiss/fancy-epigraphs-quarto@v0.0.1
+source-type: registry

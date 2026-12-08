@@ -766,7 +766,7 @@
       \iftravail@  Travail dirigé présenté \fi
       \ifphd@      Th\`ese présentée         \fi
       en vue de l'obtention du grade de\\
-      \@degree
+      \@degree\space
       en\strut\\
       \ifx\@empty\@sujet
         \dms@erreur\sujet
@@ -1738,6 +1738,17 @@
   \endgroup
 }
 
+%% Masque le titre du plan dans le PDF; il reste visible en HTML.
+\def\dms@plantitle{Plan}
+\let\dms@originalmakeschapterhead\@makeschapterhead
+\def\@makeschapterhead#1{%
+  \def\dms@currentchaptertitle{#1}%
+  \ifx\dms@currentchaptertitle\dms@plantitle
+  \else
+    \dms@originalmakeschapterhead{#1}%
+  \fi
+}
+
 \setcounter{tocdepth}{3}
 
 %% ====================================================================
@@ -1910,9 +1921,8 @@
   \begingroup
     \let\secdef\@gobbletwo \chapter
     \let\@secnumber\@empty
-    \ifx\contentsname#2\else
-      \@tocwrite{chapter}{#2}%
-    \fi
+    %% Les listes préliminaires (table des matières, figures, tableaux)
+    %% ne s'ajoutent pas elles-mêmes à la table des matières.
     \typeout{#2}%
     \expandafter\chaptermark\expandafter{#2}%
     \expandafter\@makeschapterhead\expandafter{#2}%

@@ -1,116 +1,115 @@
+---
+embed-resources: true
+---
+
 # Plan doctorat (365 pages, 31 décembre 2027) {.unnumbered}
 
-1. Introduction (15 pages) (**Novembre 2027**)
-2. État de la question, méthodologie, source (20 pages) (**Novembre 2027**)
-    1. État de la question
-        1. Temples et sanctuaires de Britannia
-        2. Tournant spatial
-        3. Web sémantique et données ouvertes liées
-    2. Problématique (5 pages)
-    3. Sources (5 pages)
-    4. Méthodologie (10 pages)
-        1. Analyse spatiale et création d’un catalogue numérique
-        2. Wikidata comme gazetteer
-3. Lieux de culte de l’âge de Fer briton (50 pages) (**Octobre-Novembre 2026**)
-    1. Les Celtes, un concept historique toujours accepté?
-    2. Religions britonnes
-        1. Aniconisme
-        2. Atectonisme
-        3. Le problème des sources littéraires
-        4. L’apport des sources archéologiques
-    3. Sanctuaires britons : description du corpus
-        1. Contexte spatial
-            1. Fermes
-            2. Habitats
-            3. Sites funéraires
-            4. Collines fortifiées
-            5. Environnements inconnus
-        2. Morphologie et nature des sanctuaires
-            1. Cairn
-            2. Dispersion d’artefacts
-            3. Enceintes
-            4. Structures architecturales et bâtiments
-                1. Formes et matériaux
-        3. Analyse spatio-temporelle
-            1. Hétérogénéité et évolution non-linéaire des sanctuaires
-            2. Schémas spatiaux régionaux
-    4. Conclusion
-4. Temples et sanctuaires romains : description du corpus (60 pages) (**Décembre-Février 2027**)
-    1. Contexte spatial
-        1. Villas
-        2. Grottes
-        3. Forts et vici
-        4. Fermes et systèmes agraires
-        5. Collines fortifiées
-        6. Industries (céramique, carrière, métal)
-        7. Sites funéraires
-        8. Villes et petites villes
-        9. Villes routières et villages
+1.  Introduction (15 pages) (**Novembre 2027**)
+2.  État de la question, méthodologie, source (20 pages) (**Novembre 2027**)
+    1.  État de la question
+        1.  Temples et sanctuaires de Britannia
+        2.  Tournant spatial
+        3.  Web sémantique et données ouvertes liées
+    2.  Problématique (5 pages)
+    3.  Sources (5 pages)
+    4.  Méthodologie (10 pages)
+        1.  Analyse spatiale et création d’un catalogue numérique
+        2.  Wikidata comme gazetteer
+3.  Lieux de culte de l’âge de Fer briton (50 pages) (**Octobre-Novembre 2026**)
+    1.  Les Celtes, un concept historique toujours accepté?
+    2.  Religions britonnes
+        1.  Aniconisme
+        2.  Atectonisme
+        3.  Le problème des sources littéraires
+        4.  L’apport des sources archéologiques
+    3.  Sanctuaires britons : description du corpus
+        1.  Contexte spatial
+            1.  Fermes
+            2.  Habitats
+            3.  Sites funéraires
+            4.  Collines fortifiées
+            5.  Environnements inconnus
+        2.  Morphologie et nature des sanctuaires
+            1.  Cairn
+            2.  Dispersion d’artefacts
+            3.  Enceintes
+            4.  Structures architecturales et bâtiments (formes et matériaux)
+        3.  Analyse spatio-temporelle
+            1.  Hétérogénéité et évolution non-linéaire des sanctuaires
+            2.  Schémas spatiaux régionaux
+        4.  Études de cas
+            1.  Hayling Island (pour exemplifier relation avec Gaule)
+            2.  Brisley, Ashford+Chilmington Green (pour exemplifier aspect funéraire). Surtout que le settlement arrête quand Westhawk Farm à côté prend de l'ampleur
+            3.  Hallaton ou Snettisham ou Cirencester? (pour exemplifier enceintes et dispersion d'artefacts)
+    4.  Conclusion
+4.  Temples et sanctuaires romains : description du corpus (60 pages) (**Décembre-Février 2027**)
+    1.  Contexte spatial
+        1.  Villas
+        2.  Grottes
+        3.  Forts et vici
+        4.  Fermes et systèmes agraires
+        5.  Collines fortifiées
+        6.  Industries (céramique, carrière, métal)
+        7.  Sites funéraires
+        8.  Villes et petites villes
+        9.  Villes routières et villages
         10. Environnements inconnus
-    2. Morphologie et nature des temples et sanctuaires
-        1. Cairn
-        2. Dispersion d’artefacts
-        3. Enceintes
-        4. Structures architecturales et bâtiments
-    3. Conclusion
-5. Études de cas (analyse spatiale) (50 pages) (**Mars-Avril 2027**)
-    1. Temple/sanctuaire #1, région 1
-    2. Temple/sanctuaire #2, région 1
-    3. Temple/sanctuaire #3, région 1
-    4. Conclusion
-6. Étude régionale (analyse spatiale) (50 pages) (**Mai-Juin 2027**)
-    1. Étude de cas, région 1
-    2. Conclusion
-7. Étude de Britannia (analyse spatiale) (50 pages) (**Juillet-Août 2027**)
-    1. Hétérogénéité et évolution non-linéaire des sanctuaires
-    2. Schémas spatiales régionaux
-    3. Conclusion
-8. Humanités numériques et la production de connaissances spatiales (analyse critique de mon approche numérique) (40 pages) (**Septembre-Octobre 2027**)
-    1. Utilisation de Wikidata
-        1. Avantages
-        2. Désavantages
-        3. Solutions(?)
-        4. Comparaison avec d’autres plateformes numériques
-            1. tDAR
-            2. ArkeoGIS/ArkeOpen
-            3. OpenAtlas (?)
-            4. Arches (?)
-            5. Open Context (?)
-            6. ADS (?)
-    2. Comparaison avec d’autres catalogues numériques
-        1. Pleiades
-        2. The Heritage Gazetteer of Libya
-        3. World Heritage Gazetteer (?)
-    3. Utilisation de Quarto (?)
-9. Conclusion (10 pages) (**Décembre 2027**)
+    2.  Morphologie et nature des temples et sanctuaires
+        1.  Cairn
+        2.  Dispersion d’artefacts
+        3.  Enceintes
+        4.  Structures architecturales et bâtiments
+    3.  Conclusion
+5.  Études de cas (analyse spatiale) (50 pages) (**Mars-Avril 2027**)
+    1.  Temple/sanctuaire #1, région 1
+    2.  Temple/sanctuaire #2, région 1
+    3.  Temple/sanctuaire #3, région 1
+    4.  Conclusion
+6.  Étude régionale (analyse spatiale) (50 pages) (**Mai-Juin 2027**)
+    1.  Étude de cas, région 1
+    2.  Conclusion
+7.  Étude de Britannia (analyse spatiale) (50 pages) (**Juillet-Août 2027**)
+    1.  Hétérogénéité et évolution non-linéaire des sanctuaires
+    2.  Schémas spatiales régionaux
+    3.  Conclusion
+8.  Humanités numériques et la production de connaissances spatiales (analyse critique de mon approche numérique) (40 pages) (**Septembre-Octobre 2027**)
+    1.  Utilisation de Wikidata
+        1.  Avantages
+        2.  Désavantages
+        3.  Solutions(?)
+        4.  Comparaison avec d’autres plateformes numériques (tDAR, ArkeoGIS/ArkeOpen, OpenAtlas (?), Arches (?), Open Context (?), ADS (?)
+    2.  Comparaison avec d’autres catalogues numériques
+        1.  Pleiades
+        2.  The Heritage Gazetteer of Libya
+        3.  World Heritage Gazetteer (?)
+    3.  Utilisation de Quarto (?)
+9.  Conclusion (10 pages) (**Décembre 2027**)
 10. Appendice papier des temples et sanctuaires (**Décembre 2027**)
 
 ## Questions générales de thèse
 
-1. Comment les lieux de culte s'inscrivent-ils dans leurs environnements spatiaux?
+1.  Comment les lieux de culte s'inscrivent-ils dans leurs environnements spatiaux?
 
-    1. Comment les lieux de culte s'articulent-ils aux établissements humains, aux activités économiques, aux voies de communication et aux éléments naturels?
-    2. Leur implantation varie-t-elle selon les types d'environnement?
-    3. Comment ces relations évoluent-elles au cours du temps?
+    1.  Comment les lieux de culte s'articulent-ils aux établissements humains, aux activités économiques, aux voies de communication et aux éléments naturels?
+    2.  Leur implantation varie-t-elle selon les types d'environnement?
+    3.  Comment ces relations évoluent-elles au cours du temps?
 
 Je cherche à comprendre en fait comment les caractéristiques d'un contexte local peut influencer ou modifier l'espace religieux
 
+2.  Comment les particularités locales d'un lieu de culte s'articulent-elles aux dynamiques régionales et provinciales?
 
-2. Comment les particularités locales d'un lieu de culte s'articulent-elles aux dynamiques régionales et provinciales?
-
-    1. Des configurations spatiales similaires apparaissent-elles dans différentes régions de Britannia?
-    2. Les différences régionales correspondent-elles à des variations dans les formes d'habitations, les paysages ou les réseaux de communication?
-    3. Les différences régionales correspondent-elles à des variations dans les formes d'habitations, de territoire ou les réseaux de communication?
-    4. Certaines formes de lieux de culte sont-elles largement répandues, tandis que d'autres restent associées à des contextes particuliers?
+    1.  Des configurations spatiales similaires apparaissent-elles dans différentes régions de Britannia?
+    2.  Les différences régionales correspondent-elles à des variations dans les formes d'habitations, les paysages ou les réseaux de communication?
+    3.  Les différences régionales correspondent-elles à des variations dans les formes d'habitations, de territoire ou les réseaux de communication?
+    4.  Certaines formes de lieux de culte sont-elles largement répandues, tandis que d'autres restent associées à des contextes particuliers?
 
 Je cherche à examiner les interactions entre le local et les autres échelles, par exemple régionale, provinciale, ou même impériale
 
+3.  Comment les configurations spatiales et la nature des lieux de culte se transforment-elles entre l'âge du Fer et l'époque romaine?
 
-3. Comment les configurations spatiales et la nature des lieux de culte se transforment-elles entre l'âge du Fer et l'époque romaine?
-
-    1. Quelles différences observe-t-on entre les corpus de l'âge du Fer et de l'époque romaine concernant les formes des lieux de culte et leurs contextes spatiaux?
-    2. Les lieux de culte de l'époque romaine apparaissent-ils dans des environnements similaires à ceux de l'âge du Fer?
-    3. Dans quelle mesure les transformations observées peuvent-elles être interprétées comme des réorganisations organisées (par l'Empire) des paysages religieux?
+    1.  Quelles différences observe-t-on entre les corpus de l'âge du Fer et de l'époque romaine concernant les formes des lieux de culte et leurs contextes spatiaux?
+    2.  Les lieux de culte de l'époque romaine apparaissent-ils dans des environnements similaires à ceux de l'âge du Fer?
+    3.  Dans quelle mesure les transformations observées peuvent-elles être interprétées comme des réorganisations organisées (par l'Empire) des paysages religieux?
 
 Je cherche à comprendre comment les lieux de culte se modifient avec l'influence de l'Empire romain et des influences culturelles et architecturales des autres provinces
 
@@ -122,10 +121,10 @@ But=caractériser les formes des lieux de culte et leurs relations avec les envi
 
 Questions du chapitre:
 
-1. **Quelles formes prennent les lieux de culte de l'âge du Fer briton, et comment leurs caractéristiques matérielles et leurs contextes spatiaux témoignent-ils de la diversité des pratiques religieuses?**
-2. Dans quelle mesure leurs formes et leurs contextes spatiaux témoignent-ils de la diversité des pratiques religieuses?
-3. Observe-t-on des variations régionales dans les formes de sanctuaires et leurs relations avec les établissements humains?
-4. Est-ce qu'il existe une évolution linéaire les lieux de culte au cours de l'âge du Fer, et que nous apprend cette évolution sur la diversité des pratiques religieuses?
+1.  **Quelles formes prennent les lieux de culte de l'âge du Fer briton, et comment leurs caractéristiques matérielles et leurs contextes spatiaux témoignent-ils de la diversité des pratiques religieuses?**
+2.  Dans quelle mesure leurs formes et leurs contextes spatiaux témoignent-ils de la diversité des pratiques religieuses?
+3.  Observe-t-on des variations régionales dans les formes de sanctuaires et leurs relations avec les établissements humains?
+4.  Est-ce qu'il existe une évolution linéaire les lieux de culte au cours de l'âge du Fer, et que nous apprend cette évolution sur la diversité des pratiques religieuses?
 
 ### Chapitre 4: Temples et sanctuaires romains : description du corpus
 
@@ -133,27 +132,29 @@ But=caractériser le corpus romain et identifier la natures et les configuration
 
 Questions du chapitre:
 
-1. Quelles formes et quels contextes caractérisent les lieux de culte de Britannia, et quelles variations observe-t-on dans leur distribution spatiale?
-2. Comment leur distribution varie-t-elle selon les types d'habitats et d'environnements?
-3. Dans quelle mesure les formes architecturales et les contextes d'implantation varient-ils au sein de la province?
-4. Quelles tendances spatiales ressortent du corpus, et quelles limites documentaires affectent leur interprétation?
-
+1.  Quelles formes et quels contextes caractérisent les lieux de culte de Britannia, et quelles variations observe-t-on dans leur distribution spatiale?
+2.  Comment leur distribution varie-t-elle selon les types d'habitats et d'environnements?
+3.  Dans quelle mesure les formes architecturales et les contextes d'implantation varient-ils au sein de la province?
+4.  Quelles tendances spatiales ressortent du corpus, et quelles limites documentaires affectent leur interprétation?
 
 ### Chapitre 5: Études de cas : analyse spatiale
 
 Comment les caractéristiques matérielles et spatiales d'un lieu de culte témoignent-elles de la manière dont les pratiques religieuses s'inscrivent dans un contexte local particulier?
 
-
 ### Chapitre 8: Humanités numériques et la production de connaissances spatiales
 
 Questions du chapitre:
 
-1. Qu’est-ce que le choix de Wikidata comme infrastructure de données change à notre manière de produire des connaissances archéologiques?
-2. Comment la modélisation des données influence-t-elle la connaissance archéologique?
-3. Comment la production collaborative des données transforme-t-elle le travail de recherche?
-4. Quelles connaissances peut-on produire grâce à Wikidata, et quelles sont ses limites?
+1.  Qu’est-ce que le choix de Wikidata comme infrastructure de données change à notre manière de produire des connaissances archéologiques?
+2.  Comment la modélisation des données influence-t-elle la connaissance archéologique?
+3.  Comment la production collaborative des données transforme-t-elle le travail de recherche?
+4.  Quelles connaissances peut-on produire grâce à Wikidata, et quelles sont ses limites?
 
+Comment par exemple le fait que c'est dans un contexte urbain change la forme, les rites, et le sacred landscape. How does the spatial context (urban, rural) impacts this site in particular
 
+chapitre 5 plus qualitative, 6-7 plus quantitative avec une touche qualitative pour vraiment retourner vers l'étude des temples
+
+add 1-2 case studies pour sanctuaires Iron Age
 
 ::: {.content-visible when-format="html"}
 ```{=html}
@@ -311,16 +312,16 @@ Questions du chapitre:
   <div class="gantt-container">
     <div class="gantt-inner" id="ganttInner">
       <table class="gantt-table" id="ganttTable">
-        <thead>
-          <tr>
-            <th class="label-col">Chapitre</th>
-            <th class="timeline-col" id="timelineHeader"></th>
-            <th class="pages-col">Pages</th>
-            <th class="deadline-col">Échéance</th>
-          </tr>
-        </thead>
-        <tbody id="ganttBody"></tbody>
-      </table>
+  <thead>
+    <tr>
+<th class="label-col">Chapitre</th>
+<th class="timeline-col" id="timelineHeader"></th>
+<th class="pages-col">Pages</th>
+<th class="deadline-col">Échéance</th>
+    </tr>
+  </thead>
+  <tbody id="ganttBody"></tbody>
+</table>
       <div class="today-line" id="todayLine"></div>
     </div>
   </div>
@@ -530,4 +531,3 @@ Questions du chapitre:
 </script>
 ```
 :::
-

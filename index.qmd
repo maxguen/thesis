@@ -1,116 +1,42 @@
-# Plan doctorat (365 pages, 31 décembre 2027) {.unnumbered}
-
-1. Introduction (15 pages) (Novembre 2027)
-2. État de la question, méthodologie, source (20 pages) (Novembre 2027)
-    1. État de la question
-        1. Temples et sanctuaires de Britannia
-        2. Tournant spatial
-        3. Web sémantique et données ouvertes liées
-    2. Problématique (5 pages)
-    3. Sources (5 pages)
-    4. Méthodologie (10 pages)
-        1. Analyse spatiale et création d’un catalogue numérique
-        2. Wikidata comme gazetteer
-3. Lieux de culte de l’âge de Fer briton (50 pages) (Octobre-Novembre 2026)
-    1. Les Celtes, un concept historique toujours accepté?
-    2. Religions britonnes
-        1. Aniconisme
-        2. Atectonisme
-        3. Le problème des sources littéraires
-        4. L’apport des sources archéologiques
-    3. Sanctuaires britons : description du corpus
-        1. Contexte spatial
-            1. Fermes
-            2. Habitats
-            3. Sites funéraires
-            4. Collines fortifiées
-            5. Environnements inconnus
-        2. Morphologie et nature des sanctuaires
-            1. Cairn
-            2. Dispersion d’artefacts
-            3. Enceintes
-            4. Structures architecturales et bâtiments
-                1. Formes et matériaux
-        3. Analyse spatio-temporelle
-            1. Hétérogénéité et évolution non-linéaire des sanctuaires
-            2. Schémas spatiaux régionaux
-    4. Conclusion
-4. Temples et sanctuaires romains : description du corpus (60 pages) (Décembre-Février 2027)
-    1. Contexte spatial
-        1. Villas
-        2. Grottes
-        3. Forts et vici
-        4. Fermes et systèmes agraires
-        5. Collines fortifiées
-        6. Industries (céramique, carrière, métal)
-        7. Sites funéraires
-        8. Villes et petites villes
-        9. Villes routières et villages
-        10. Environnements inconnus
-    2. Morphologie et nature des temples et sanctuaires
-        1. Cairn
-        2. Dispersion d’artefacts
-        3. Enceintes
-        4. Structures architecturales et bâtiments
-    3. Conclusion
-5. Études de cas (analyse spatiale) (50 pages) (Mars-Avril 2027)
-    1. Temple/sanctuaire #1, région 1
-    2. Temple/sanctuaire #2, région 1
-    3. Temple/sanctuaire #3, région 1
-    4. Conclusion
-6. Étude régionale (analyse spatiale) (50 pages) (Mai-Juin 2027)
-    1. Étude de cas, région 1
-    2. Conclusion
-7. Étude de Britannia (analyse spatiale) (50 pages) (Juillet-Août 2027)
-    1. Hétérogénéité et évolution non-linéaire des sanctuaires
-    2. Schémas spatiales régionaux
-    3. Conclusion
-8. Humanités numériques et la production de connaissances spatiales (analyse critique de mon approche numérique) (40 pages) (Septembre-Octobre 2027)
-    1. Utilisation de Wikidata
-        1. Avantages
-        2. Désavantages
-        3. Solutions(?)
-        4. Comparaison avec d’autres plateformes numériques
-            1. tDAR
-            2. ArkeoGIS/ArkeOpen
-            3. OpenAtlas (?)
-            4. Arches (?)
-    2. Comparaison avec d’autres catalogues numériques
-        1. Pleiades
-        2. The Heritage Gazetteer of Libya
-        3. World Heritage Gazetteer (?)
-    3. Utilisation de Quarto (?)
-9. Conclusion (10 pages) (Décembre 2027)
-10. Appendice papier des temples et sanctuaires (Décembre 2027)
-
-
-Type de questions et résumés des chapitres importants :
-
-Chapitre 4 : Caractériser la distribution du corpus
-Où se trouvent les lieux de culte et dans quels contextes archéologiques apparaissent-ils?
--	Distribution des lieux de culte associés aux villas, aux forts, aux villes, etc.
--	Répartition géographique des différentes formes de temples et sanctuaires.
--	Premières observations sur les relations avec les routes, les habitats et les éléments naturels.
--	Exemples illustrant les configurations spatiales du corpus.
-
-Chapitre 5 : Comprendre les configurations locales
-Comment un lieu de culte s'insère-t-il dans un paysage archéologique particulier?
--	Relations entre un temple, son habitat et les voies de communication.
--	Organisation de l'espace autour du lieu de culte.
--	Transformations de ces relations au fil du temps.
--	Limites de ce que les sites permettent de reconstituer.
-
-Chapitre 6-7 Interpréter les configurations à des échelles plus larges
-Les configurations locales se retrouvent-elles dans une région? Que révèle leur comparaison à l'échelle de Britannia?
--	Comparaison des lieux de culte dans une région.
--	Relations avec les systèmes d'habitat et les réseaux de circulation.
--	Variations régionales et concentrations provinciales.
--	Hétérogénéité et évolution non linéaire des lieux de culte.
-
-
-
+# Plan {.unnumbered .unlisted}
 
 ::: {.content-visible when-format="html"}
+
+(300 pages, fin août 2027) **Pas à jour, voir autre qmd**
+
+1. Introduction (20 pages) Juin-Juillet 2027
+
+2. État de la question (30 pages) 2027	
+   1. Temples et sanctuaires de Britannia
+   2. Tournant spatial
+   3. Web sémantique/LOD
+
+3. Problématique (5 pages) Juillet-Septembre 2026
+
+4. Sources (10 pages) Juillet-Septembre 2026
+
+5. Méthodologie (5 pages) Juillet-Septembre 2026
+    1. Wikidata comme gazetteer
+
+6. Analyse typologique des temples (60 pages) Octobre-Novembre 2026
+
+7. Analyse spatiale d’une région (50 pages)	Décembre-Janvier 2027
+    1. étude comparée avec Gaule?
+
+8. Analyse spatiale d’un temple (40 pages) Février-Mars 2027
+
+9. Comment Wikidata change mon analyse de mon gazetteer, comparaison par rapport à d’autres gazetteer aussi, pros/cons, solutions(?), how to go further. Analyse donc critique de mon approche numérique Avril 2027
+
+10.    Conclusion (20 pages) Juin-Juillet 2027
+
+11.    Appendix (gazetteer simplifié)
+
+Séparer le travail méthodologique du travail d’analyse, comme ça, c’est moins intense selon Gabby.
+
+Mettre aussi combien de pages j’ai fait sur mon objectif pour m’encourager 
+
+
+
 ```{=html}
 <style>
   .gantt-wrap {
@@ -134,8 +60,8 @@ Les configurations locales se retrouvent-elles dans une région? Que révèle le
     width: 10px; height: 10px; border-radius: 2px;
     display: inline-block; margin-right: 4px;
   }
-  .gantt-container { width: 100%; overflow-x: auto; }
-  .gantt-table { width: 100%; min-width: 2400px; border-collapse: collapse; }
+  .gantt-container { width: 100%; overflow-x: visible; }
+  .gantt-table { width: 100%; border-collapse: collapse; }
   .gantt-table thead th {
     font-size: 12px; font-weight: 500; color: #6b7280;
     padding: 4px 6px; text-align: center;
@@ -146,14 +72,8 @@ Les configurations locales se retrouvent-elles dans une région? Que révèle le
   }
   .gantt-table thead th.pages-col { width: 80px; min-width: 80px; }
   .gantt-table thead th.deadline-col { width: 90px; min-width: 90px; text-align: left; }
-  .gantt-table thead th.label-col,
-  .label-cell {
-    position: sticky; left: 0; z-index: 5;
-    background: #fff;
-  }
   .gantt-row { border-bottom: 1px solid #f3f4f6; }
   .gantt-row:hover { background: #fafafa; }
-  .gantt-row:hover .label-cell { background: #fafafa; }
   .label-cell {
     padding: 8px 8px 8px 0; font-size: 13px;
     width: 150px; min-width: 150px;
@@ -245,7 +165,7 @@ Les configurations locales se retrouvent-elles dans une région? Que révèle le
   <div class="gantt-header">
     <div>
       <div class="gantt-title">Progression de la thèse</div>
-      <div class="gantt-subtitle">Fin prévue : décembre 2027 &nbsp;·&nbsp; 365 pages au total</div>
+      <div class="gantt-subtitle">Fin prévue : août 2027 &nbsp;·&nbsp; 300 pages au total</div>
     </div>
   </div>
 
@@ -276,33 +196,28 @@ Les configurations locales se retrouvent-elles dans une région? Que révèle le
 <script>
 (function() {
   var chapters = [
-    { num: "1",  name: "Introduction",  pages: 15, start: "2027-11-01", end: "2027-11-30" },
-    { num: "2",  name: "État de la question, méthodologie, source ",  pages: 40, start: "2027-11-01", end: "2027-11-30" },
-    { num: "3",  name: "Lieux de culte de l’âge de Fer briton ",  pages: 50,  start: "2026-10-01", end: "2026-11-30" },
-    { num: "4",  name: "Temples et sanctuaires romains : description du corpus ",  pages: 60, start: "2026-12-01", end: "2027-03-01" },
-    { num: "5",  name: "Études de cas (analyse spatiale) ",  pages: 50,  start: "2027-03-01", end: "2027-04-30" },
-    { num: "6",  name: "Étude régionale (analyse spatiale)", pages: 50, start: "2027-05-03", end: "2027-06-30" },
-    { num: "7",  name: "Étude de Britannia (analyse spatiale)",  pages: 50, start: "2027-07-01", end: "2027-08-31" },
-    { num: "8",  name: "Humanités numériques et la production de connaissances spatiales",  pages: 40, start: "2027-09-01", end: "2027-10-29" },
-    { num: "9",  name: "Conclusion",  pages: 10, start: "2027-12-01", end: "2027-12-31" },
-    { num: "10", name: "Appendice",  pages: 0, start: "2027-12-01", end: "2027-12-31" },
+    { num: "1",  name: "Introduction",                  pages: 20, start: "2027-06-01", end: "2027-07-31" },
+    { num: "2",  name: "État de la question",           pages: 30, start: "2027-05-01", end: "2027-05-31" },
+    { num: "3",  name: "Problématique",                 pages: 5,  start: "2026-07-01", end: "2026-09-30" },
+    { num: "4",  name: "Sources",                       pages: 10, start: "2026-07-01", end: "2026-09-30" },
+    { num: "5",  name: "Méthodologie",                  pages: 5,  start: "2026-07-01", end: "2026-09-30" },
+    { num: "6",  name: "Analyse typologique",           pages: 60, start: "2026-10-01", end: "2026-11-30" },
+    { num: "7",  name: "Analyse spatiale — région",     pages: 50, start: "2026-12-01", end: "2027-01-31" },
+    { num: "8",  name: "Analyse spatiale — temple",     pages: 40, start: "2027-02-01", end: "2027-03-31" },
+    { num: "9",  name: "Critique numérique (Wikidata)", pages: 40, start: "2027-04-01", end: "2027-04-30" },
+    { num: "10", name: "Conclusion",                    pages: 20, start: "2027-06-01", end: "2027-07-31" },
   ];
 
   var STATE_KEY = "gantt_phd_pages_v4";
-  var today  = new Date();
-  today.setHours(0, 0, 0, 0);
-  var tStart = new Date("2026-09-01");
-  var tEnd   = new Date("2027-12-31");
+  var today  = new Date("2026-06-08");
+  var tStart = new Date("2026-07-01");
+  var tEnd   = new Date("2027-07-31");
   var totalMs = tEnd - tStart;
 
   var pagesDone = {};
   try { var s = localStorage.getItem(STATE_KEY); if (s) pagesDone = JSON.parse(s); } catch(e) {}
 
   function save() { try { localStorage.setItem(STATE_KEY, JSON.stringify(pagesDone)); } catch(e) {} }
-
-  function todayPct() {
-    return Math.max(0, Math.min(100, ((today - tStart) / totalMs) * 100));
-  }
 
   function pct(dateStr) {
     return Math.max(0, Math.min(100, ((new Date(dateStr) - tStart) / totalMs) * 100));
@@ -339,7 +254,7 @@ Les configurations locales se retrouvent-elles dans une région? Que révèle le
 
   function buildRows() {
     var tbody = document.getElementById("ganttBody");
-    var tp = todayPct();
+    var todayPct = pct(today.toISOString().slice(0,10));
     tbody.innerHTML = "";
     chapters.forEach(function(ch, i) {
       var left  = pct(ch.start);
@@ -355,7 +270,7 @@ Les configurations locales se retrouvent-elles dans une région? Que révèle le
           '<span class="chap-name">' + ch.name + '</span>' +
         '</td>' +
         '<td class="bar-cell" style="position:relative;">' +
-          '<div style="position:absolute;left:' + tp.toFixed(2) + '%;top:0;bottom:0;width:2px;background:#D85A30;z-index:3;pointer-events:none;"></div>' +
+          '<div style="position:absolute;left:' + todayPct.toFixed(2) + '%;top:0;bottom:0;width:2px;background:#D85A30;z-index:3;pointer-events:none;"></div>' +
           '<div style="margin-left:' + left.toFixed(2) + '%;width:' + width.toFixed(2) + '%;">' +
             '<div class="bar-bg">' +
               '<div class="bar-fill" id="fill_' + i + '" style="width:' + fp.toFixed(1) + '%;"></div>' +
@@ -420,13 +335,6 @@ Les configurations locales se retrouvent-elles dans une région? Que révèle le
   buildRows();
   buildSummary();
   attachListeners();
-
-  // Centre la frise sur la ligne d'aujourd'hui à l'ouverture
-  var sc = document.querySelector(".gantt-container");
-  var cell = document.querySelector(".bar-cell");
-  if (sc && cell) {
-    sc.scrollLeft = Math.max(0, cell.offsetLeft + (todayPct() / 100) * cell.offsetWidth - sc.clientWidth / 2);
-  }
 
 })();
 </script>

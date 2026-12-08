@@ -1,5 +1,16 @@
 # Résumé {.unnumbered}
 
-# Abstract
+# Abstract {.unnumbered}
 
-In summary, this book has no content whatsoever.
+<!--
+```{=latex}
+\clearpage
+\phantomsection
+\tableofcontents
+
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{Liste des figures}
+\listoffigures
+```
+-->

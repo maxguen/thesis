@@ -7,13 +7,26 @@ book:
   title: "Thèse"
   author: "Maxime Guénette"
   date: "4/16/2026"
+  repo-url: https://github.com/maxguen/thesis
+  repo-actions: [edit, issue]
+  # downloads: [pdf]
+  #sidebar:
+   # style: docked
+    #background: light
   chapters:
     - index.qmd
     - resume.qmd
     - remerciement.qmd
-    - chapters/intro.qmd
-    - chapters/fer.qmd
-    - chapters/dh.qmd
+    - chapters/chapitre_1_intro.qmd
+    - chapters/chapitre_2.qmd
+    - chapters/chapitre_3.qmd
+    - chapters/chapitre_4.qmd
+    - chapters/chapitre_5.qmd
+    - chapters/chapitre_6.qmd
+    - chapters/chapitre_7.qmd
+    - chapters/chapitre_8.qmd
+    - chapters/chapitre_9_conclu.qmd
+    - chapters/appendice_1.qmd
     - references.qmd
 
   page-footer: 
@@ -25,15 +38,21 @@ link-citations: false
 
 format:
   html:
+    css: filters/style.css
     theme:
-      - cosmo
-      - brand
+      light:
+        - flatly
+        - brand
+      dark:
+        - darkly
+        - brand
   pdf:
+    latex-output-dir: ../../../../../../../private/tmp/thesis-latex
     include-in-header: 
       text: |
         \usepackage{epigraph}
         \setlength{\epigraphrule}{0em}
-        \setlength{\beforeepigraphskip}{-2em}
+        \setlength{\beforeepigraphskip}{1em}
         \setlength{\afterepigraphskip}{1em}
     documentclass: dms
     mainfont: LibertinusSerif-Regular.otf
